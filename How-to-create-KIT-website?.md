@@ -62,7 +62,7 @@ root
           |--page_software-development-view.md
 ```
 
-6. To generate the `OpenAPI` based documentation of your KIT, please consult the [Plugins section](#Plugins) to configure your instance of the `Docusaurus-OpenAPI-Docs` in the `docusaurus.config.js`.
+6. To generate the `OpenAPI` based documentation of your KIT, please consult the [Plugins section](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki#plugins) to configure your instance of the `Docusaurus-OpenAPI-Docs` in the `docusaurus.config.js`.
 
 7. Add your newly created KIT documentation to the Kits `sidebar` page, by incorporating the following declaration in the sidebar object of the `sidebar.js` file:
 
