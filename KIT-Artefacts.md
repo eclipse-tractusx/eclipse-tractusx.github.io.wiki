@@ -84,7 +84,7 @@ Deliverables:
 -	Tutorial video or screenshot documentation
 
 
-## Whitepaper
+## Whitepaper [optional]
 A whitepaper outlines the overall objectives of a KIT regarding a specific business problem. It provides readers with background information on the topic, identifies key challenges and solutions to those challenges, evaluates alternative approaches to solving the business problem at hand, and offers recommendations for action.
 
 Deliverable:
@@ -92,7 +92,7 @@ Deliverable:
 -	Link to the whitepaper
 
 
-## Semantic Models
+## Semantic Models [recommended]
 The semantic data models are a method of structuring data that includes semantic information that adds a basic meaning to the data and the relationships that lie between them to enable interoperability.
 
 Deliverables:
@@ -100,17 +100,17 @@ Deliverables:
 -	Link to the semantic data models (GitHub)
 
 
-## Logic / Schema
+## Logic / Schema [optional]
 Logic / schemas provides a definition of the minimum viable business process that must be implemented to enable interoperability.
 
 Deliverables: Description
 
-## Business Process
+## Business Process [recommended]
 
 * Business Architecture
 * Access & Usage Policies
 
-## Standards:
+## Standards: [mandatory]
 Links to the relevant standards (Association Library)
 
 
@@ -120,7 +120,7 @@ Links to the relevant standards (Association Library)
 ... provides developers with resources to accelerate the development of apps and services.
 
 
-## API Specifications
+## API Specifications  [mandatory]
 Deliverable:
 - Introduction to the API
 - Whats the main focus of the API
@@ -131,21 +131,21 @@ Deliverable:
 `Example for OpenAPI integration:`
 https://eclipse-tractusx.github.io/docs/kits/Business%20Partner%20Kit/Software%20Development%20View/Pool%20Api/business-partner-data-management-pool
 
-## Sample Data
+## Sample Data [recommended]
 
 Deliverable:
 -	Description on how to use the sample data
 -	File with sample data
 
 
-## Reference Implementation
+## Reference Implementation [recommended]
 
 Deliverable:
 -	Description
 -	Link to repository 
 
 
-## Documentation in the context of development
+## Documentation in the context of development [recommended]
 
 Deliverable:
 -	Arch42
