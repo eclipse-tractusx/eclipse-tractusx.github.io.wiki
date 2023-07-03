@@ -1,6 +1,6 @@
 ## Project Structure
 
-Following our project structure, the collection of our KITs documentation is developed in the `./docs/kits` folder, where each KIT is a subfolder called by its name for organisation purposes. The `Data Chain KIT`, for example, is defined here: `./docs/kits/Data Chain Kit`.
+Following our project structure, the collection of our KITs documentation is developed in the `./docs-kits/kits` folder, where each KIT is a subfolder called by its name for organisation purposes. The `Data Chain KIT`, for example, is defined here: `./docs-kits/kits/Data Chain Kit`.
 
 Each folder/KIT's content is structured in at least four pages/subfolders:
 
@@ -15,18 +15,18 @@ Each folder/KIT's content is structured in at least four pages/subfolders:
 
 ## Steps to add a NewKit documentation
 
-1. Create a folder under the `./docs/kits` with the name of the KIT you are developing the documentation of
+1. Create a folder under the `./docs-kits/kits` with the name of the KIT you are developing the documentation of
 
 ```
 root
-|---docs
+|---docs-kits
     |--NewKIT
 ```
 
 2. Inside the `NewKIT` folder, add a `page_adoption-view.md` file with the content that suits your use case
 ```
 root
-|--docs
+|--docs-kits
     |--NewKIT
        |--page_adoption-view.md
 ```
@@ -34,7 +34,7 @@ root
 3. Inside the `NewKIT` folder, add a `page_software-operation-view.md` file with the content that suits your use case
 ```
 root
-|--docs
+|--docs-kits
     |--NewKIT
        |--page_adoption-view.md
        |--page_software-operation-view.md
@@ -43,7 +43,7 @@ root
 4. Inside the `NewKIT` folder, add a `page_documentation.md` file with the content that suits your use case
 ```
 root
-|--docs
+|--docs-kits
     |--NewKIT
        |--page_adoption-view.md
        |--page_software-operation-view.md
@@ -53,7 +53,7 @@ root
 5. Inside the `NewKIT` folder, add a `Software Development View` folder that contains a `page_software-development-view.md` file with the content that suits your use case
 ```
 root
-|--docs
+|--docs-kits
     |--NewKIT
        |--page_adoption-view.md
        |--page_software-operation-view.md
@@ -64,11 +64,10 @@ root
 
 6. To generate the `OpenAPI` based documentation of your KIT, please consult the [Plugins section](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki#plugins) to configure your instance of the `Docusaurus-OpenAPI-Docs` in the `docusaurus.config.js`.
 
-7. Add your newly created KIT documentation to the Kits `sidebar` page, by incorporating the following declaration in the sidebar object of the `sidebar.js` file:
+7. Add your newly created KIT documentation to the Kits `sidebar` page, by incorporating the following declaration in the sidebar object of the `sidebarsDocsKits.js` file:
 
 ```javascript
 const sidebars = {
-    // other sidebars
     kits: [
         // copy from here...
         {
@@ -90,3 +89,5 @@ const sidebars = {
 };
 
 ```
+
+**Note** the sidebars may required bigger customisation based on your requirements, for that matters consult the [official documentation](https://docusaurus.io/docs/2.2.0/sidebar)    
