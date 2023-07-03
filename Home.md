@@ -8,9 +8,9 @@ Our documentation website was developed with [Docusaurus 2.0](https://docusaurus
 
 As an allowed user, you'll encounter 2 possible scenarios to modify the documentation of the project. In the following, you'll find instructions on how to modify the documentation in either scenario:
 
-- #### Adding/Modifying `.md` files in the `docs/` folder
+- #### Adding/Modifying `.md` files in the `./docs`, `./docs-kits` and `./blog` folder
 
-One of the benefits of [Docusaurus 2.0](https://docusaurus.io/) is that if you [create a doc](https://docusaurus.io/docs/create-doc) by adding an `.md` &/or `.mdx` file under the `/docs` folder, a page will automatically be generated according to our theme. For more information about [configuration](https://docusaurus.io/docs/configuration), [styling](https://docusaurus.io/docs/styling-layout) and [advanced topics](https://docusaurus.io/docs/advanced), please consult the documentation.
+One of the benefits of [Docusaurus 2.0](https://docusaurus.io/) is that if you [create a doc](https://docusaurus.io/docs/create-doc) by adding an `.md` &/or `.mdx` file under the mentioned folders (each folder is dedicated to an specific content which will be be explained in detail), a page will automatically be generated according to our theme. For more information about [configuration](https://docusaurus.io/docs/configuration), [styling](https://docusaurus.io/docs/styling-layout) and [advanced topics](https://docusaurus.io/docs/advanced), please consult the documentation.
 
 _**Tip**_ If you don't want to display the content of an `.md` file as a page, and avoid that its content is generated as a `sidebar` item, ([sidebar](https://docusaurus.io/docs/sidebar)) you should prefix the name of the file with an underscore key (_). In that way *Docusaurus* will ignore this file and will not generate a Docs page for its content. 
 *Example:* `_example.md` 
@@ -24,11 +24,11 @@ In the [Plugins](#Plugins) section, we describe the plugins involved in the `.ya
 
 In the development of this project, we have used [MaterialUI](https://mui.com/) for the creation of the components detailed below: 
 
-- #### FAQs Component
+- #### FAQs and ProductAccordionCard Components
 
-The `<FAQsComponent />` makes use of a [Basic Accordion](https://mui.com/material-ui/react-accordion/#basic-accordion), to toggle the answers to the frequently asked questions that we receive about the use of this application.
+The `<FAQsComponent />` and <ProductAccordionCard /> make use of a [Basic Accordion](https://mui.com/material-ui/react-accordion/#basic-accordion), to toggle the answers to the frequently asked questions that we receive about the use of this application and the list of Products displayed in the `community` page.
 
-The components forming the FAQ are imported as follows: 
+The components forming the mentioned UI are imported as follows: 
 
     import Accordion from '@mui/material/Accordion';
     import AccordionSummary from '@mui/material/AccordionSummary';
@@ -39,7 +39,7 @@ The components forming the FAQ are imported as follows:
 
 - #### React-Slick Carousel
 
-Our `<CarouselComponent />` is developed with the help of `React-slick:"^0.29.0"` and its `Slick-Carousel:"^1.8.1"`. 
+Our `<NewsTickerComponent />` is developed with the help of `React-slick:"^0.29.0"` and its `Slick-Carousel:"^1.8.1"`. 
 
 For its installation and use, you can follow one of these links:
 
@@ -47,7 +47,7 @@ For its installation and use, you can follow one of these links:
 [GittHub](https://github.com/akiran/react-slick)
 [DOCS](https://react-slick.neostack.com/docs/get-started)
 
-In our project, we use the carousel component to display of all our KITS from the `homepage`.
+In our project, we use the `NewsTicker` component to display the main titles of news written in the `./blog` folder and displayed in the  `HomePageHeader` component.
 
 ### Plugins
 
@@ -88,7 +88,7 @@ For more information regarding the options of this plugin, check [here](https://
 
 - #### Docusaurus-OpenApi-Docs [GitHub Repo](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs)
 
-Once we have the `yaml` file with the definitions of the methods, either obtained via the `Docusaurus-Plugin-Remote-Content` or because the file was defined locally in our project, we can generate documentation pages. To do this, we can take advantage of the `Docusaurus` features and the Docusaurus-OpenApi-Docs plugin. It generates `.mdx` files located in the `docs` folder, which will be parsed into our predefined UI.
+Once we have the `yaml` file with the definitions of the methods, either obtained via the `Docusaurus-Plugin-Remote-Content` or because the file was defined locally in our project, we can generate documentation pages. To do this, we can take advantage of the `Docusaurus` features and the Docusaurus-OpenApi-Docs plugin. It generates `.mdx` files located in the `docs-kits` folder, which will be parsed into our predefined UI. Checkout our [wiki page: Creating an open API Documentation](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Creating-an-open-API-documentation) for more specifics. 
 
 For example, out of the following `yaml` definition: 
 
