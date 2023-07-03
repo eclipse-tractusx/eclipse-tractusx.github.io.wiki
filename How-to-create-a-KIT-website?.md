@@ -90,4 +90,60 @@ const sidebars = {
 
 ```
 
-**Note** the sidebars may required bigger customisation based on your requirements, for that matters consult the [official documentation](https://docusaurus.io/docs/2.2.0/sidebar)    
+**Note** the sidebars may required bigger customisation based on your requirements, for that matters consult the [official documentation](https://docusaurus.io/docs/2.2.0/sidebar)
+
+8. After the NewKIT documentation and the corresponding `sidebar` are created, you would want to make it accessible from the `NavBar` of the page. More specifically under the `KITs dropdown menu`:
+
+![Screenshot 2023-07-03 at 18 29 49](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/assets/68547995/fcbdab92-f1ae-4014-be66-48e63077c658)
+
+This is easily handled by `Docusaurus` in the `docusaurus.config.js` file, where you'll need to add to the existing `navbar` object your newly created `route` and `label` (name of kit) to be added as a `dropdown` menu item. More specifically in:
+
+```js
+themeConfig:
+    /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
+    ({
+      // ...
+      navbar: {
+        title: 'Eclipse Tractus-X',
+        logo: {
+          alt: 'Eclipse Tractus-X logo',
+          src: 'img/logo_tractus-x.svg',
+        },
+        items: [
+          // ...
+          {
+            type: 'dropdown',
+            label: 'KITs',
+            position: 'left',
+            to: '/developer',
+            items: [
+              {
+                to: '/docs-kits/kits/Business%20Partner%20Kit/Adoption%20View',
+                label: 'Business Partner',
+              },
+              {
+                to: '/docs-kits/kits/Data%20Chain%20Kit/Adoption%20View',
+                label: 'Data Chain',
+              },
+              {
+                to: '/docs-kits/kits/tractusx-edc/docs/kit/adoption-view/Adoption%20View',
+                label: 'Connector',
+              },
+              {
+                to: '/docs-kits/kits/Traceability%20Kit/Adoption%20View%20Traceability%20Kit',
+                label: 'Traceability',
+              },
+              // ********* add here your object specifying "to" and "label" *********** 
+            ],
+          },
+          // ...
+        ]
+      }
+      // ...
+    })
+```
+
+To know more about the `NavBar` options and how to implement this and other features in it please check the [Docusaurus - NavBar Documentation](https://docusaurus.io/docs/2.2.0/api/themes/configuration#navbar-dropdown)
+
+
+  
