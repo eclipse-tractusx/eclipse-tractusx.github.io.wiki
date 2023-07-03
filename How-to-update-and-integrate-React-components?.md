@@ -63,7 +63,7 @@ This component's content is defined in the `./utils/newsTitles.js` file, and fol
     {
       date: "10.02.2023",
       title: "Eclipse Tractus-X Developer Portal is LIVE!",
-      blogLink: "/blog/portal-is-live" // "/blog/same-as-slug-defined-in-post-metadata-info"
+      blogLink: "/blog/portal-is-live" // "/blog/same-as-the-slug-defined-in-the-post-frontmatter-info"
     },
   ]
 ```
