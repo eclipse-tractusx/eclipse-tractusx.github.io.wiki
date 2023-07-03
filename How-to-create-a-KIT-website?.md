@@ -19,47 +19,52 @@ Each folder/KIT's content is structured in at least four pages/subfolders:
 
 ```
 root
-|---docs-kits
-    |--NewKIT
+|--docs-kits
+   |--kits
+      |--NewKIT
 ```
 
 2. Inside the `NewKIT` folder, add a `page_adoption-view.md` file with the content that suits your use case
 ```
 root
 |--docs-kits
-    |--NewKIT
-       |--page_adoption-view.md
+   |--kits
+      |--NewKIT
+         |--page_adoption-view.md
 ```
 
 3. Inside the `NewKIT` folder, add a `page_software-operation-view.md` file with the content that suits your use case
 ```
 root
 |--docs-kits
-    |--NewKIT
-       |--page_adoption-view.md
-       |--page_software-operation-view.md
+   |--kits
+      |--NewKIT
+         |--page_adoption-view.md
+         |--page_software-operation-view.md
 ```
 
 4. Inside the `NewKIT` folder, add a `page_documentation.md` file with the content that suits your use case
 ```
 root
 |--docs-kits
-    |--NewKIT
-       |--page_adoption-view.md
-       |--page_software-operation-view.md
-       |--page_documentation.md
+   |--kits
+      |--NewKIT
+         |--page_adoption-view.md
+         |--page_software-operation-view.md
+         |--page_documentation.md
 ```
 
 5. Inside the `NewKIT` folder, add a `Software Development View` folder that contains a `page_software-development-view.md` file with the content that suits your use case
 ```
 root
 |--docs-kits
-    |--NewKIT
-       |--page_adoption-view.md
-       |--page_software-operation-view.md
-       |--page_documentation.md
-       |--Software Development View
-          |--page_software-development-view.md
+   |--kits
+      |--NewKIT
+         |--page_adoption-view.md
+         |--page_software-operation-view.md
+         |--page_documentation.md
+         |--Software Development View
+            |--page_software-development-view.md
 ```
 
 6. To generate the `OpenAPI` based documentation of your KIT, please consult the [Plugins section](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki#plugins) to configure your instance of the `Docusaurus-OpenAPI-Docs` in the `docusaurus.config.js`.
