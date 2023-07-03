@@ -26,7 +26,7 @@ In the development of this project, we have used [MaterialUI](https://mui.com/) 
 
 - #### FAQs and ProductAccordionCard Components
 
-The `<FAQsComponent />` and <ProductAccordionCard /> make use of a [Basic Accordion](https://mui.com/material-ui/react-accordion/#basic-accordion), to toggle the answers to the frequently asked questions that we receive about the use of this application and the list of Products displayed in the `community` page.
+The `<FAQsComponent />` and `<ProductAccordionCard />` make use of a [Basic Accordion](https://mui.com/material-ui/react-accordion/#basic-accordion), to toggle the answers to the frequently asked questions that we receive about the use of this application and the list of Products displayed in the `community` page.
 
 The components forming the mentioned UI are imported as follows: 
 
