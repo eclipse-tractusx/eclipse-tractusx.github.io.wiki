@@ -156,6 +156,6 @@ The results of your newly created _KIT_ will be visible only (for now) in the `N
 
 To access the `Next` and the rest of the versions, you'll notice a `dropdown` menu with all of them in the `top-right` corner of the `NavBar` that is only been displayed when the user is navigating any of the existing `KITs`.
 
-Please check our [Understanding our multi-instance and versioning behavoiur](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Understanding-our-Multi-instance-and-Versioning-behaviour) page, where we explain a little bit more in deep the structure of the project, the different instances of documentation, how to create versions and how the conditional rendering of the `versions dropdown` menu is been handled.
+Please check our [Understanding our multi-instance and versioning behaviour](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Understanding-our-multi-instance-and-versioning-behaviour) page, where we explain a little bit more in deep the structure of the project, the different instances of documentation, how to create versions and how the conditional rendering of the `versions dropdown` menu is been handled.
 
   
