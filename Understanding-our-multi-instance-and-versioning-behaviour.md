@@ -1,0 +1,1 @@
+Like mentioned in the [important to know!](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/How-to-create-a-KIT-website%3F#important-to-know) section, 
