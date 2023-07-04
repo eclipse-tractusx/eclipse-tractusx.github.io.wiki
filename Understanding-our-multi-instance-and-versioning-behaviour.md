@@ -34,4 +34,7 @@ _**IMPORTANT**_ do not tag a new version unless is explicitly requested by the `
 
 ## Versions dropdown menu
 
+Following the [Navbar docs version dropdown](https://docusaurus.io/docs/2.2.0/api/themes/configuration#navbar-docs-version-dropdown) documentation, our `versions dropdown` menu is defined here:
+
+
 
