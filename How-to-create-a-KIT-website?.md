@@ -150,5 +150,10 @@ themeConfig:
 
 To know more about the `NavBar` options and how to implement this and other features in it please check the [Docusaurus - NavBar Documentation](https://docusaurus.io/docs/2.2.0/api/themes/configuration#navbar-dropdown)
 
+## Important to know!
+
+The results of your newly created _KIT_ will be visible only (for now) in the `Next` version of the documentation. When a `new version` is due to be created, all of your additions plus the ones from other _KITs_ will be taking part of said new released. To understand more about how `Docusaurus` handle the [versioning](https://docusaurus.io/docs/2.2.0/versioning) and more specifically the [versioning of multi-instance](https://docusaurus.io/docs/2.2.0/docs-multi-instance) projects, please check the official documentation.
+
+To access the `Next` and the rest of the versions, you'll notice a `dropdown` menu with all of them in the `top-right` corner that is only been displayed when the user is navigating any of the existing `KITs`. 
 
   
