@@ -36,5 +36,30 @@ _**IMPORTANT**_ do not tag a new version unless is explicitly requested by the `
 
 Following the [Navbar docs version dropdown](https://docusaurus.io/docs/2.2.0/api/themes/configuration#navbar-docs-version-dropdown) documentation, our `versions dropdown` menu is defined here:
 
+```js
+themeConfig:
+    /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
+    ({
+      // ...
+      navbar: {
+        title: 'Eclipse Tractus-X',
+        logo: {
+          alt: 'Eclipse Tractus-X logo',
+          src: 'img/logo_tractus-x.svg',
+        },
+        items: [
+          // ...
+          {
+            type: 'docsVersionDropdown',
+            docsPluginId: 'docs-kits',
+            position: 'right'
+          },
+          // ...
+        ]
+      }
+      // ...
+    })
+```
+
 
 
