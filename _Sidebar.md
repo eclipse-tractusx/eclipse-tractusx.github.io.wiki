@@ -14,3 +14,10 @@
 **Fourth Eclipse Tractus-X Community Days**
 - [Welcome](Fourth-Eclipse-Tractus‐X-Community-Days-May-2025)
 - Workshops / Tutorials
+  - EDC Tutorial / Dataspace Connectivity
+  - PURIS
+  - Basyx next level AAS
+  - Develop a CHat App
+  - AAS/SAMM Workshop
+- Challenges / Coding
+  - Industry Core Hub "Functional development SDK Tractus-X"
