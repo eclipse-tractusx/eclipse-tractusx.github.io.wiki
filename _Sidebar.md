@@ -13,7 +13,7 @@
 
 **Fourth Eclipse Tractus-X Community Days**
 - [Welcome](Fourth-Eclipse-Tractus‐X-Community-Days-May-2025)
-- Business Perspective
+- [Business Perspective](fourth-eclipse-tractus‐x-community-days/Business-Perspective)
 - Workshops / Tutorials
   - EDC Tutorial / Dataspace Connectivity
   - PURIS
