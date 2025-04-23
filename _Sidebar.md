@@ -1,18 +1,18 @@
-- [Home](Home.md)
+- [Home](Home)
 
 **Working with KITs**
 - [Automate KIT documentation update](Automate-KIT-documentation-update)
-- [How to create a KIT website](How-to-create-a-KIT-website%3F.md)
-- [KIT Artefacts](KIT-Artefacts.md)
-- [Understanding our multi instance and versioning behaviour](Understanding-our-multi-instance-and-versioning-behaviour.md)
+- [How to create a KIT website](How-to-create-a-KIT-website%3F)
+- [KIT Artefacts](KIT-Artefacts)
+- [Understanding our multi instance and versioning behaviour](Understanding-our-multi-instance-and-versioning-behaviour)
 
 **Working with the Webpage**
-- [Creating an open API documentation](Creating-an-open-API-documentation.md)
-- [How to update and integrate React components](How-to-update-and-integrate-React-components%3F.md)
-- [How to update the News page](How-to-Update-the-News-page-by-adding-a-new-post%3F.md)
+- [Creating an open API documentation](Creating-an-open-API-documentation)
+- [How to update and integrate React components](How-to-update-and-integrate-React-components%3F)
+- [How to update the News page](How-to-Update-the-News-page-by-adding-a-new-post%3F)
 
 **Fourth Eclipse Tractus-X Community Days**
-- [Welcome](Fourth-Eclipse-Tractus‐X-Community-Days-May-2025.md)
+- [Welcome](Fourth-Eclipse-Tractus‐X-Community-Days-May-2025)
   - TBD
   - TBD
 - TBD
