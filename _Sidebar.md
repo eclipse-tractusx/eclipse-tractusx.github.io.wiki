@@ -1,7 +1,7 @@
 - [Home](Home.md)
 
 **Working with KITs**
-- [Automate KIT documentation update](Automate-KIT-documentation-update.md)
+- [Automate KIT documentation update](Automate-KIT-documentation-update)
 - [How to create a KIT website](How-to-create-a-KIT-website%3F.md)
 - [KIT Artefacts](KIT-Artefacts.md)
 - [Understanding our multi instance and versioning behaviour](Understanding-our-multi-instance-and-versioning-behaviour.md)
