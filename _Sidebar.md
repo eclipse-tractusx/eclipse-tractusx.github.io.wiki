@@ -14,11 +14,12 @@
 **Fourth Eclipse Tractus-X Community Days**
 - [Welcome](Fourth-Eclipse-Tractus‐X-Community-Days-May-2025)
 - [Business Perspective](Business-Perspective)
+- [Business game (Catena-X)](Business-Game)
 - Workshops / Tutorials
-  - EDC Tutorial / Dataspace Connectivity
-  - PURIS
-  - Basyx next level AAS
-  - Develop a CHat App
-  - AAS/SAMM Workshop
+  - [EDC Tutorial / Dataspace Connectivity](EDC-Tutorial-Dataspace-Connectivity)
+  - [PURIS](PURIS)
+  - [Basyx next level AAS](Basyx-next-level-AAS)
+  - [Develop a Chat App](Develop-a-Chat-App)
+  - [AAS/SAMM Workshop](AAS-SAMM-Workshop)
 - Challenges / Coding
-  - Industry Core Hub "Functional development SDK Tractus-X"
+  - [Industry Core Hub "Functional development SDK Tractus-X"](Industry-Core-Hub-SDK-Tractus-X)
