@@ -16,3 +16,9 @@ The **Fourth Eclipse Tractus-X Community Days** offer a unique platform to learn
 - **Presentations:** Learn more about use cases, apps, KITs, publications and much more – even without programming knowledge.
 
 We are particularly pleased to welcome **Prof. Dr Boris Otto** this year! With his expertise in data management and digital platforms, he will provide valuable insights for the community.
+
+[Download the agenda](https://arena2036.de/files/FinaleBilder/05_Veranstaltungen/ARENA-X/Fourth_Eclipse_Tractus-X_Community_Days/CDs_AGENDA.pdf)
+
+**Registration for the event at ARENA2036 in Stuttgart**
+
+You can [register](https://eveeno.com/272304835) for the event at ARENA2036 in Stuttgart.
