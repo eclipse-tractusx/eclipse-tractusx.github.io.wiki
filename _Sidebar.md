@@ -13,6 +13,4 @@
 
 **Fourth Eclipse Tractus-X Community Days**
 - [Welcome](Fourth-Eclipse-Tractus‐X-Community-Days-May-2025)
-  - TBD
-  - TBD
-- TBD
+- Workshops / Tutorials
