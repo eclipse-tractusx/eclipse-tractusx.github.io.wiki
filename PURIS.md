@@ -1,8 +1,6 @@
-# PURIS – Get started with the FOSS application for supply reliability
-
 ## Description
 
-TBD
+Get started with the FOSS application for supply reliability
 
 ## Responsible, Contact Person
 
