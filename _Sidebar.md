@@ -8,6 +8,7 @@
   - [Basyx next level AAS](Basyx-next-level-AAS)
   - [Develop a Chat App](Develop-a-Chat-App)
   - [AAS/SAMM Workshop](AAS-SAMM-Workshop)
+    - [Test](Test)
 - Challenges / Coding
   - [Industry Core Hub "Functional development SDK Tractus-X"](Industry-Core-Hub-SDK-Tractus-X)
 
