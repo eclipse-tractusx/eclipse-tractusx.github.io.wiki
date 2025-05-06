@@ -10,7 +10,12 @@ Deploying my own Dataspace - EDC Tutorial
 
 ## Prerequisites/Requirements
 
-TBD
+For local deployment (on your host machine, the following tools are needed)
+
+- jq
+- helm
+- kubectl
+- minikube
 
 ## Challenges -> Description
 
@@ -67,3 +72,4 @@ Try to activate the Portal (and other components)
 - [tractus-x-umbrella](https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/README.md)
 - [Policy Playground](https://eclipse-tractusx.github.io/tutorial-resources/policy-playground/)
 - [video](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io.largefiles/tree/main/umbrella/video-tutorials)
+- Link to Bruno collection
