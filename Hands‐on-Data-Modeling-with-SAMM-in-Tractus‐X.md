@@ -24,7 +24,15 @@ We are offering beginners, and experienced model stewards a session on semantic 
 
 ## Prerequisites/Requirements
 
-TBD
+For the workshop you should download the editors and SDK beforehand
+
+**Aspect Model Editor**
+
+Download [ESMF Aspect Model Editor](https://github.com/eclipse-esmf/esmf-aspect-model-editor/releases/tag/v5.6.0)
+
+**AASX Package Explorer**
+only Windows
+Download [AASX Package Explorer - aasx-package-explorer.LATEST.*](https://github.com/eclipse-aaspe/package-explorer/actions/runs/10762699861))
 
 ## Challenges -> Description
 
