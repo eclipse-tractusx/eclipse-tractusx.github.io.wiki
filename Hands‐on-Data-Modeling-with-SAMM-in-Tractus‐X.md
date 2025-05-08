@@ -22,6 +22,11 @@ We are offering beginners, and experienced model stewards a session on semantic 
 - **Markus Samarajiwa** *Subject Matter Expert Digital Twin, msg Industry Solution Consulting*
 - **Johann Schuetz** *Senior Expert Standardization, Semantics Manager, Catena-X Automotive Network e.V.*
 
+***
+
+## Topics
+
+
 ## Prerequisites/Requirements
 
 For the workshop you should download the editors and SDK beforehand
