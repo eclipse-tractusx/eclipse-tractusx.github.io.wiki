@@ -1,6 +1,8 @@
 ## Why should you join?
  
 **Get a hands-on kickstart on modeling with SAMM and defining the data exchange standards in Tracus-X**
+
+
  
 Are you a modeler?
 
@@ -8,7 +10,7 @@ Or you want to learn or at least get a first impression how modelling for Digita
 
 The role of model stewards is crucial for the success of data exchange in dataspaces like [Catena-X](https://catena-x.net/) or the new projects in the context of Manufacturing-X, to mention only [Factory-X - The Digital Ecosystem ](https://factory-x.org/)as the biggest one. First thing to agree on is which data should be exchanged in which use case and what exactly is the meaning (= semantics) of the data being exchanged.
 
-If you are interested then join this Tutorial at the [3rd Tractus-X Community Days](https://arena2036.de/en/event-reader/third-eclipse-tractus-x-community-days-2).
+If you are interested then join this Tutorial at the [4th Tractus-X Community Days](https://arena2036.de/en/reader/fourth-eclipse-tractus-x-community-days).
 
 We are offering beginners, and experienced model stewards a session on semantic modeling with SAMM and how to contribute to the semantic modeling process in Tractus-X. You will learn how to work with the Semantic Aspect Modeler an open source tool within the [Eclipse Foundation Top Level Project „Digital Twin“ ](https://projects.eclipse.org/projects/dt)driven by the [IDTA - Industrial Digital Twin Association](https://idtwin.org/).
 
