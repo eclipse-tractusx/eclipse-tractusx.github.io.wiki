@@ -27,8 +27,6 @@ We are offering beginners, and experienced model stewards a session on semantic 
 ## Challenges -> Description
 
 ***
-## Downloads and Useful Links
-
 ### Prerequisites/Requirements
 
 For the workshop you should download the editors and SDK beforehand
@@ -56,8 +54,14 @@ For the workshop you should download the editors and SDK beforehand
 
 ***
 
-### Tipps and Tricks
+### Tipps and Tricks - Useful Links
 
-**Create an aspect model [Modeling with the Aspect Model Editor](https://eclipse-esmf.github.io/ame-guide/modeling/modeling.html)
+
+**Create an aspect model** [Modeling with the Aspect Model Editor](https://eclipse-esmf.github.io/ame-guide/modeling/modeling.html)
+
+**Import aspect model to AASX Package Explorer
+
+<span style="color:blue">some *blue* text</span> File→Import…→Import SAMM Aspect into Concept Descriptions…
+
 
 
