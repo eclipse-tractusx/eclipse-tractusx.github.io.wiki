@@ -61,7 +61,8 @@ For the workshop you should download the editors and SDK beforehand
 
 **Import aspect model to AASX Package Explorer
 
-<span style="color:blue">some *blue* text</span> File→Import…→Import SAMM Aspect into Concept Descriptions…
-
+<span style="color:blue">
+File→Import…→Import SAMM Aspect into Concept Descriptions…
+</span>
 
 
