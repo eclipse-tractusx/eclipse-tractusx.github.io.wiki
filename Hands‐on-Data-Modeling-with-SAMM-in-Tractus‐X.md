@@ -1,8 +1,6 @@
-## Description
-
-Get a hands-on kickstart on modeling with SAMM and defining the data exchange standards in Tracus-X
+## Get a hands-on kickstart on modeling with SAMM and defining the data exchange standards in Tracus-X
  
-Why should you join?
+""Why should you join?""
  
 Are you a modeler?
 
