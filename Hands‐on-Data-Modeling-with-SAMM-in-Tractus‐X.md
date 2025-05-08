@@ -26,15 +26,21 @@ We are offering beginners, and experienced model stewards a session on semantic 
 
 For the workshop you should download the editors and SDK beforehand
 
-**Aspect Model Editor**: Download [ESMF Aspect Model Editor](https://github.com/eclipse-esmf/esmf-aspect-model-editor/releases/tag/v5.6.0)
+**Aspect Model Editor**: [ESMF Aspect Model Editor](https://github.com/eclipse-esmf/esmf-aspect-model-editor/releases/tag/v5.6.0)
 
-**AASX Package Explorer** (only Windows): Download [AASX Package Explorer - aasx-package-explorer.LATEST.*](https://github.com/eclipse-aaspe/package-explorer/actions/runs/10762699861)
+**AASX Package Explorer** (only Windows): [AASX Package Explorer - aasx-package-explorer.LATEST.*](https://github.com/eclipse-aaspe/package-explorer/actions/runs/10762699861)
 
 **ESMF CLI for Generation and Validation**
 
 [ESMF SDK - samm-cli-2.9.6-windows-x86_64](https://github.com/eclipse-esmf/esmf-sdk/releases/tag/v2.9.6)
 
 [ESMF SDK - samm-cli-2.9.6-linux*](https://github.com/eclipse-esmf/esmf-sdk/releases/tag/v2.9.6)
+
+**AAS Test Engines for validation of Submodel Templates (optional)** [Follow installation guide for AAS Test Engine](https://github.com/admin-shell-io/aas-test-engines)
+
+**Download example models**
+
+
 
 ## Challenges -> Description
 
