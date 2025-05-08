@@ -24,8 +24,10 @@ We are offering beginners, and experienced model stewards a session on semantic 
 
 ***
 
-## Topics
+## Challenges -> Description
 
+***
+## Downloads and Useful Links
 
 ## Prerequisites/Requirements
 
@@ -52,13 +54,6 @@ For the workshop you should download the editors and SDK beforehand
 **Download example models**
 
 
+***
 
-## Challenges -> Description
 
-TBD
-
-## Downloads and Useful Links
-
-- Link1
-- Link2
-- Link3
