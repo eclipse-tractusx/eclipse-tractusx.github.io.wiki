@@ -29,7 +29,7 @@ We are offering beginners, and experienced model stewards a session on semantic 
 ***
 ## Downloads and Useful Links
 
-## Prerequisites/Requirements
+### Prerequisites/Requirements
 
 For the workshop you should download the editors and SDK beforehand
 
@@ -55,5 +55,9 @@ For the workshop you should download the editors and SDK beforehand
 
 
 ***
+
+### Tipps and Tricks
+
+**Create an aspect model [Modeling with the Aspect Model Editor](https://eclipse-esmf.github.io/ame-guide/modeling/modeling.html)
 
 
