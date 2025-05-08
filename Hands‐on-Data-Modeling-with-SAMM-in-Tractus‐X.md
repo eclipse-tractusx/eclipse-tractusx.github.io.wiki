@@ -1,0 +1,37 @@
+## Description
+
+Get a hands-on kickstart on modeling with SAMM and defining the data exchange standards in Tracus-X
+ 
+Why should you join?
+ 
+Are you a modeler?
+
+Or you want to learn or at least get a first impression how modelling for Digital Twins works in practice?
+
+The role of model stewards is crucial for the success of data exchange in dataspaces like [Catena-X](https://catena-x.net/) or the new projects in the context of Manufacturing-X, to mention only [Factory-X - The Digital Ecosystem ](https://factory-x.org/)as the biggest one. First thing to agree on is which data should be exchanged in which use case and what exactly is the meaning (= semantics) of the data being exchanged.
+
+If you are interested then join this Tutorial at the [3rd Tractus-X Community Days](https://arena2036.de/en/event-reader/third-eclipse-tractus-x-community-days-2).
+
+We are offering beginners, and experienced model stewards a session on semantic modeling with SAMM and how to contribute to the semantic modeling process in Tractus-X. You will learn how to work with the Semantic Aspect Modeler an open source tool within the [Eclipse Foundation Top Level Project „Digital Twin“ ](https://projects.eclipse.org/projects/dt)driven by the [IDTA - Industrial Digital Twin Association](https://idtwin.org/).
+
+## Responsible, Contact Person
+
+- **Tomasz Jacewski** *Expert for Semantic Modelling, Bosch*
+- **Rolf Bosse** *Member Technical Committee for Modelling in Catena-X e.V. and Lead CX-NEXT TAP3.2, Mercedes-Benz*
+- **Lena Sauermann** *Member Digital Twin Expert Group, msg*
+- **Markus Samarajiwa** *Subject Matter Expert Digital Twin, msg Industry Solution Consulting*
+- **Johann Schuetz** *Senior Expert Standardization, Semantics Manager, Catena-X Automotive Network e.V.*
+
+## Prerequisites/Requirements
+
+TBD
+
+## Challenges -> Description
+
+TBD
+
+## Downloads and Useful Links
+
+- Link1
+- Link2
+- Link3
