@@ -51,7 +51,7 @@ For the workshop you should download the editors and SDK beforehand
 
 **AASX Package Explorer** (only Windows):
 
-[AASX Package Explorer - aasx-package-explorer.LATEST.*](https://github.com/eclipse-aaspe/package-explorer/actions/runs/10762699861)
+[AASX Package Explorer](https://github.com/eclipse-aaspe/package-explorer/releases/tag/v2025-03-25.alpha) - download [aasx-package-explorer.2025-03-25.alpha.zip](https://github.com/eclipse-aaspe/package-explorer/releases/download/v2025-03-25.alpha/aasx-package-explorer.2025-03-25.alpha.zip)
 
 **ESMF CLI for Generation and Validation**
 
