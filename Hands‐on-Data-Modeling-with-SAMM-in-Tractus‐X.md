@@ -21,6 +21,7 @@ We are offering beginners, and experienced model stewards a session on semantic 
 - **Lena Sauermann** *Member Digital Twin Expert Group, msg*
 - **Markus Samarajiwa** *Subject Matter Expert Digital Twin, msg Industry Solution Consulting*
 - **Johann Schuetz** *Senior Expert Standardization, Semantics Manager, Catena-X Automotive Network e.V.*
+- **Birgit Boss** *Lead Technical Committee for Modelling in Catena-X e.V. and Lead Workgroup Open Technology in IDTA*
 
 ***
 
