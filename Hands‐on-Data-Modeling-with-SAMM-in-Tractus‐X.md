@@ -79,4 +79,10 @@ For the workshop you should download the editors and SDK beforehand
 File→Import…→Import SAMM Aspect into Concept Descriptions…
 </span>
 
+***
 
+## More useful links
+
+[ESMF](https://eclipse-esmf.github.io/esmf-documentation/index.html)
+
+[SAMM AAS Mapping](https://eclipse-esmf.github.io/esmf-developer-guide/tooling-guide/java-aspect-tooling.html#mapping-aas)
