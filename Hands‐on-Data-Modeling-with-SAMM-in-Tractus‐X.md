@@ -79,8 +79,9 @@ For the workshop you should download the editors and SDK beforehand
 File→Import…→Import SAMM Aspect into Concept Descriptions…
 </span>
 
+
 <span style="padding:10px;background-color:#f0f0f0"> 
-Text with padding and background.
+File→Import…→Import SAMM Aspect into Concept Descriptions…
 </span>
 
 Known restrictions: this file will not validate because it is using extensions for supporting aspect models
