@@ -93,3 +93,5 @@ Known restrictions: this file will not validate because it is using extensions f
 [ESMF](https://eclipse-esmf.github.io/esmf-documentation/index.html)
 
 [SAMM AAS Mapping](https://eclipse-esmf.github.io/esmf-developer-guide/tooling-guide/java-aspect-tooling.html#mapping-aas)
+
+[Specifications Asset Administration Shell](https://admin-shell-io.github.io/aas-specs-antora/)
