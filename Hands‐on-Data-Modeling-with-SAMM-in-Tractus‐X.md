@@ -73,12 +73,17 @@ For the workshop you should download the editors and SDK beforehand
 
 **Create an aspect model** [Modeling with the Aspect Model Editor](https://eclipse-esmf.github.io/ame-guide/modeling/modeling.html)
 
-**Import aspect model to AASX Package Explorer
+**Import aspect model to AASX Package Explorer**
 
 <span style="color:blue">
 File→Import…→Import SAMM Aspect into Concept Descriptions…
 </span>
 
+<span style="padding:10px;background-color:#f0f0f0"> 
+Text with padding and background.
+</span>
+
+Known restrictions: this file will not validate because it is using extensions for supporting aspect models
 ***
 
 ## More useful links
