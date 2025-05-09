@@ -26,6 +26,20 @@ We are offering beginners, and experienced model stewards a session on semantic 
 
 ## Challenges -> Description
 
+### Create Aspect Model and Submodel Template with [ESMF](https://github.com/eclipse-esmf)
+
+1. Create your first aspect model using the Aspect Model Editor (AME). As an example we will be modeling the diagnostic trouble code list of a vehicle. A diagnostic trouble code (DTC) is a standardized error or warning code issued by different subsystems of a vehicle and can be used by a service technician to analyze any issues with a vehicle. The domain expert has given you the following description of the data.
+* What you want to have is the _list_ of "diagnostic trouble codes" from the OBD system
+* Each code comes with a timestamp
+* Each code has three digits
+* The first indicates the affected subsystem P=Powertrain    C=Chassis    U=Network    B=Body
+* The next two are a fault code, where the first is between 0-3, the second between A-Z
+* There is a time given when the DTC list of DTCs was cleared the last time
+2. …Yes, it also tells you (in hours) for how long the car was driven while at least one fault was present
+Generate Submodel Template (SMT) from aspect model using ESMF CLI
+
+
+
 ***
 ### Prerequisites/Requirements
 
