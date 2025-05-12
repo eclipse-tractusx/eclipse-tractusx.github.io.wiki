@@ -8,7 +8,7 @@ If you're fast, you can start working on deploying puris with the Umbrella Helm 
 
 - **Tom Meyer** *Fraunhofer ISST, Co-Lead Expert Group PURIS*
 - **Haydar Qarawlus** *Product Owner Data Space Participation, Fraunhofer ISST*
-- **Ernst Schrewe** *Fraunhofer ISST*
+- **Ernst Schrewe** *Fraunhofer ISST, Top Contributor PURIS FOSS Plattform Basis*
 
 ## Prerequisites/Requirements
 
