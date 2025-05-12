@@ -12,11 +12,11 @@ If you're fast, you can start working on deploying puris with the Umbrella Helm 
 
 ## Prerequisites/Requirements
 
-The following tools MUST be installed to participate: 
+The following tools **MUST **be installed to participate: 
 
 - [Bruno client](https://www.usebruno.com/downloads) (Postman alternative)
 
-To perform the extra tasks, the following requirements are mandatory:
+To perform the extra tasks, the following tools **MUST** be installed:
 
 - Local kubernetes cluster such as [kind](https://kind.sigs.k8s.io/docs/user/quick-start/) or [minikube](https://kubernetes.io/de/docs/tasks/tools/install-minikube/)
 - [kubectl](https://kubernetes.io/de/docs/tasks/tools/)
@@ -27,7 +27,7 @@ To perform the extra tasks, the following requirements are mandatory:
 
 ## Challenges
 
-Imagine you're a company in manufacturing that plays its part in the supply chain: 
+Imagine you're a company in manufacturing that plays its part in the supply network: 
 
 - your customers order goods
 - you source goods required to fulfill the order
