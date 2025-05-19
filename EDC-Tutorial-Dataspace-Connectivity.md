@@ -6,7 +6,7 @@ Deploying my own Dataspace - EDC Tutorial
 
 - **Stephan Bauer** *Platform Domain Manager | Manager for Network Services, Catena-X Automotive Network e.V.*
 - **Tatjana Wiest** *IT Project Manager – Automotive Digitalization, Polygran*
-- **Mikel Garcia Bartolome**
+- **Mikel Garcia Bartolome** *Dataspace Consultant - LKS Next*
 
 ## Prerequisites/Requirements
 
