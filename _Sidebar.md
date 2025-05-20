@@ -5,7 +5,7 @@
 - Workshops / Tutorials
   - [EDC Tutorial / Dataspace Connectivity](EDC-Tutorial-Dataspace-Connectivity)
   - [PURIS](PURIS)
-  - [Basyx next level AAS](Basyx-next-level-AAS)
+  - [Access Management with EDC & AAS](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Access-Management-with-EDC-&-AAS)
   - [Develop a Chat App](Develop-a-Chat-App)
   - [AAS/SAMM Workshop](Hands‐on-Data-Modeling-with-SAMM-in-Tractus‐X)
 - Challenges / Coding
