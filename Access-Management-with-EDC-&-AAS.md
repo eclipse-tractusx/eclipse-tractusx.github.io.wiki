@@ -46,4 +46,4 @@ By the end of the session, participants will experience a realistic simulation i
 
 
 ## Downloads and Useful Links
-- Download link to material will be provided in the session
+- https://oc.iese.de/index.php/s/vz2AsLv5T97Clws
