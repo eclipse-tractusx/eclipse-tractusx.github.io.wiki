@@ -36,8 +36,10 @@ We are offering beginners, and experienced model stewards a session on semantic 
 * The first indicates the affected subsystem P=Powertrain    C=Chassis    U=Network    B=Body
 * The next two are a fault code, where the first is between 0-3, the second between A-Z
 * There is a time given when the DTC list of DTCs was cleared the last time
-2. …Yes, it also tells you (in hours) for how long the car was driven while at least one fault was present
-Generate Submodel Template (SMT) from aspect model using ESMF CLI
+* …Yes, it also tells you (in hours) for how long the car was driven while at least one fault was present
+2. Generate Submodel Template (SMT) from aspect model using ESMF CLI
+
+
 
 
 
@@ -48,7 +50,7 @@ For the workshop you should download the editors and SDK beforehand
 
 **Aspect Model Editor**
 
-[ESMF Aspect Model Editor](https://github.com/eclipse-esmf/esmf-aspect-model-editor/releases/tag/v5.6.0)
+[ESMF Aspect Model Editor](https://github.com/eclipse-esmf/esmf-aspect-model-editor/releases)
 
 **AASX Package Explorer** (only Windows):
 
