@@ -52,7 +52,7 @@ For the workshop you should download the editors and SDK beforehand
 
 [ESMF Aspect Model Editor](https://github.com/eclipse-esmf/esmf-aspect-model-editor/releases)
 
-**AASX Package Explorer** (only Windows):
+**AASX Package Explorer** (only Windows, optional):
 
 [AASX Package Explorer](https://github.com/eclipse-aaspe/package-explorer/releases/tag/v2025-03-25.alpha) - download [aasx-package-explorer.2025-03-25.alpha.zip](https://github.com/eclipse-aaspe/package-explorer/releases/download/v2025-03-25.alpha/aasx-package-explorer.2025-03-25.alpha.zip)
 
