@@ -3,8 +3,8 @@
 - **Stephan Bauer**  
   *Platform Domain Manager | Manager for Network Services, Catena-X Automotive Network e.V.*
 
-- **Tatjana Wiest**  
-  *IT Project Manager – Automotive Digitalization, Polygran*
+- **Nikolay Peshev**  
+  *Technical Solution Consultant – Automotive Digitalization, Polygran*
 
 - **Mikel Garcia Bartolome**  
   *Dataspace Consultant – LKS Next*
