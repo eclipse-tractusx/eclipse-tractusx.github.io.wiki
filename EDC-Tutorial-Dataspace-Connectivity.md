@@ -1,12 +1,3 @@
-
-# Deploying My Own Dataspace – EDC Tutorial
-
-## 📌 Description
-
-Deploying my own Dataspace - EDC Tutorial
-
----
-
 ## 👥 Responsible, Contact Persons
 
 - **Stephan Bauer**  
