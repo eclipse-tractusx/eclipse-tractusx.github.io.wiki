@@ -83,6 +83,15 @@ Table 2: *Overview of Services, their naming scheme and an example.*
 > - Always start with a get and hover over the variables before posting.
 > - The PURIS backend hosts a swager-ui at `{{base-url}}/catena/swagger-ui/index.html`.
 
+## Getting Started 
+
+1. Clone the [repository](https://github.com/eclipse-tractusx/puris)
+2. Navigate to `etx-community-days` ([this folder](https://github.com/eclipse-tractusx/puris/blob/main/etx-community-days))
+  - Find the data for your partner in CASE_DATA.md
+  - Find tasks & help in TASKS.md
+3. **OPEN** the bruno collection by selecting the folder above it
+
+![image](https://github.com/user-attachments/assets/0cc63cdd-c879-4e6d-b127-50651eee1779)
 
 ## Downloads and Useful Links
 
