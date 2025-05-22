@@ -11,8 +11,13 @@ Develop a Chat App – Your first use case app with EDC Connectors, guided by a 
 ## Prerequisites/Requirements
 
 - Laptop
-- Java 17 installed
-- Docker engine installed
+- Docker
+- JDK 21, including JAVA_HOME setup correctly
+- Node 22 + Yarn
+- Bash / Git Bash
+- GitHub Container Registry Login: docker login ghcr.io
+- GitHub Maven Registry Credentials
+
 
 ## Challenges -> Description
 
@@ -46,4 +51,7 @@ By the end of the workshop, you’ll have a functioning application that allows 
 
 
 ## Downloads and Useful Links
-Coming soon
+The installation of the environment may take some time. You want to install it beforehand to save time during the workshop. You can find the complete set of requisites here:
+https://github.com/sovity/edc-ce/tree/main/examples/chat-app
+
+Out tutorial: https://github.com/sovity/edc-ce/tree/main/examples/chat-app/tutorial
