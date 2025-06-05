@@ -8,8 +8,9 @@
   - [Access Management with EDC & AAS](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Access-Management-with-EDC-&-AAS)
   - [Develop a Chat App](Develop-a-Chat-App)
   - [AAS/SAMM Workshop](Hands‐on-Data-Modeling-with-SAMM-in-Tractus‐X)
+  - [Business Workshop ‐ IC‐Hub ‐ Industry Core Part Management](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Business-Workshop-%E2%80%90-IC%E2%80%90Hub-%E2%80%90-Industry-Core-Part-Management)
 - Challenges / Coding
-  - [Industry Core Hub "Functional development SDK Tractus-X"](Industry-Core-Hub-SDK-Tractus-X)
+  - [Tractus‐X SDK Challenge ‐ Build Dataspace Ready Apps FAST](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Business-Workshop-%E2%80%90-IC%E2%80%90Hub-%E2%80%90-Industry-Core-Part-Management)
 
 **General**
 - [Home](Home)
