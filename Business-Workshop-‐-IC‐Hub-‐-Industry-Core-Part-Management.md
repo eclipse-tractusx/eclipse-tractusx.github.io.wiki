@@ -1,4 +1,4 @@
-# 🚀 Tractus-X@Manufacturing-X Challenge: Create, Share, and Explore Your Digital Twin Vehicle Part
+# 🚀 Tractus-X@Industry Core Challenge: Create, Share, and Explore Your Digital Twin Vehicle Part
 
 Welcome to the **Industry Core Hub Workshop** — your entry point into the world of **Digital Twins** and **Data Spaces** using **Eclipse Tractus-X** technology. You will step into the role of a **digital product creator**, crafting your own unique vehicle part and experiencing how **data sharing across company boundaries** works in a secure and collaborative way.
 
