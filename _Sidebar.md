@@ -10,7 +10,7 @@
   - [AAS/SAMM Workshop](Hands‐on-Data-Modeling-with-SAMM-in-Tractus‐X)
   - [Business Workshop ‐ IC‐Hub ‐ Industry Core Part Management](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Business-Workshop-%E2%80%90-IC%E2%80%90Hub-%E2%80%90-Industry-Core-Part-Management)
 - Challenges / Coding
-  - [Tractus‐X SDK Challenge ‐ Build Dataspace Ready Apps FAST](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Business-Workshop-%E2%80%90-IC%E2%80%90Hub-%E2%80%90-Industry-Core-Part-Management)
+  - [Tractus‐X SDK Challenge ‐ Build Dataspace Ready Apps FAST](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Tractus%E2%80%90X-SDK-Challenge-%E2%80%90-Build-Dataspace-Ready-Apps-FAST)
 
 **General**
 - [Home](Home)
