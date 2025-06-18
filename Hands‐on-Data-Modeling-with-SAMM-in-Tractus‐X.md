@@ -98,4 +98,6 @@ Known restrictions: this file will not validate because it is using extensions f
 
 [Specifications Asset Administration Shell](https://admin-shell-io.github.io/aas-specs-antora/)
 
+## Slides from the Workshop
+
 [Tractus-X CommunityDays Workshop.pdf](https://github.com/user-attachments/files/20798868/Tractus-X.CommunityDays.Workshop.pdf)
