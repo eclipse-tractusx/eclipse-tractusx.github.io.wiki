@@ -97,4 +97,5 @@ Known restrictions: this file will not validate because it is using extensions f
 [SAMM AAS Mapping](https://eclipse-esmf.github.io/esmf-developer-guide/tooling-guide/java-aspect-tooling.html#mapping-aas)
 
 [Specifications Asset Administration Shell](https://admin-shell-io.github.io/aas-specs-antora/)
+
 [Tractus-X CommunityDays Workshop.pdf](https://github.com/user-attachments/files/20798868/Tractus-X.CommunityDays.Workshop.pdf)
