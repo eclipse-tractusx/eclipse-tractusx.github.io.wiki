@@ -101,3 +101,4 @@ Known restrictions: this file will not validate because it is using extensions f
 ## Slides from the Workshop
 
 [Tractus-X CommunityDays Workshop.pdf](https://github.com/user-attachments/files/20798868/Tractus-X.CommunityDays.Workshop.pdf)
+[Tractus-X Days 2025-05 AASX Package Explorer.pdf](https://github.com/user-attachments/files/20862325/Tractus-X.Days.2025-05.AASX.Package.Explorer.pdf)
