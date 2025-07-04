@@ -73,6 +73,7 @@ For local deployment (on your host machine), the following tools are needed:
 - helm  
 - kubectl  
 - minikube
+- [Bruno](https://www.usebruno.com/downloads)
 
 ---
 
