@@ -30,7 +30,7 @@ You’ll use:
 
 ### 🎯 Goal: Create a vehicle part in JSON format and register it in the Digital Twin Registry.
 
-1. **Open the Industry Core Hub** and click on:
+1. **Open the Industry Core Hub** and click on: https://frontend-ichub.int.catena-x.net
    - **"Create New Catalog Part"**
 
 2. A dialog will appear with a JSON template like this:
