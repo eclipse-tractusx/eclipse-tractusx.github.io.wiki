@@ -119,7 +119,7 @@ It is easy for you to manage the information when the parts are in "Catalog" or 
 
 1. Download the **API walkthrough collection**.
    - Compatible with **Postman** or **Insomnia**.
-   - https://github.com/eclipse-tractusx/industry-core-hub/wiki/Postman-Collection
+   - https://bcgcatenax-my.sharepoint.com/:u:/g/personal/mathias_moser_catena-x_net/EVHUy69vkJtFh8_4hfw1YY4Bc9ixXWoO0xcRuXQl4s958g?e=iW4vqc
 2. Follow the steps in the collection on the walk though collections to:
 
 > [!IMPORTANT]
