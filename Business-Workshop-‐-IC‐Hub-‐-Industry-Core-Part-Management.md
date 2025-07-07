@@ -22,7 +22,7 @@ You’ll use:
 - ✅ **Industry Core Hub Web App** (URL will be provided)
 - ✅ **AI Assistant** like [ChatGPT](https://chat.openai.com/), Copilot, Claude, etc.
 - ✅ A car in the workshop area for **real-world inspiration**
-- ✅ **API tool** like [Postman](https://www.postman.com/), [Bruno](https://www.usebruno.com/), or [Insomnia](https://insomnia.rest/) to explore digital twins
+- ✅ **API tool** like [Postman](https://www.postman.com/) or [Insomnia](https://insomnia.rest/) to explore digital twins
 
 ---
 
@@ -118,8 +118,8 @@ It is easy for you to manage the information when the parts are in "Catalog" or 
 ### 🎯 Goal: Discover and retrieve the data of your shared part using APIs.
 
 1. Download the **API walkthrough collection**.
-   - Compatible with **Postman**, **Bruno**, or **Insomnia**.
-
+   - Compatible with **Postman** or **Insomnia**.
+   - https://github.com/eclipse-tractusx/industry-core-hub/wiki/Postman-Collection
 2. Follow the steps in the collection on the walk though collections to:
 
 > [!IMPORTANT]
