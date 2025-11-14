@@ -1,10 +1,10 @@
 Eclipse Tractus-X Community Days serve as a platform for collaboration, innovation and knowledge exchange within the Tractus-X ecosystem. Building on the success of previous events, these days bring together industry leaders, developers and open source enthusiasts to shape the future of digital transformation.
 
-![image](https://github.com/user-attachments/assets/9b0da03e-761b-4b2f-b2f4-6d56912fab3e)
+![image](https://github.com/user-attachments/assets/b9d871a5-bfb0-4132-a175-9a03906554a1)
 
 **Supported by**
 
-![image](https://github.com/user-attachments/assets/24bbcd94-d43b-47b8-9c6f-046be5d3aaeb)
+![image](https://github.com/user-attachments/assets/dec302aa-9f2f-41a6-8dfa-f59e74cf341b)
 
 *Why should you participate in the Fourth Eclipse Tractus-X Community Days?*
 
