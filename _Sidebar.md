@@ -1,22 +1,22 @@
 **Fifth Eclipse Tractus-X Community Days**
-- [Welcome](5-Fifth-Eclipse-Tractus‐X-Community-Days-Dec-2025)
+- [Welcome](Fifth-Eclipse-Tractus‐X-Community-Days-Dec-2025)
 - Business Perspective
-  - [Synergies between Tractus-X and the Eclipse Dataspace Working Group](5-Synergies-between-Tractus-X-and-the-Eclipse-Dataspace-Working-Group) 
-  - [Joining forces Spain and ARENA2036](5-Joining-forces-Spain-and-ARENA2036)
-  - [Dataspace activity in Japan](5-Dataspace-activity-in-Japan)
-  - [LKS Next Esauto-X: Demo center for Spanish automotive industry](5-LKS-Next-Esauto-X--Demo-center-for-Spanish-automotive-industry)
-  - [Improvements of the EDC Connector to reduce headache of developers](5-Improvements-of-the-EDC-Connector-to-reduce-headache-of-developers)
+  - [Synergies between Tractus-X and the Eclipse Dataspace Working Group](Synergies-between-Tractus-X-and-the-Eclipse-Dataspace-Working-Group) 
+  - [Joining forces Spain and ARENA2036](Joining-forces-Spain-and-ARENA2036)
+  - [Dataspace activity in Japan](Dataspace-activity-in-Japan)
+  - [LKS Next Esauto-X: Demo center for Spanish automotive industry](LKS-Next-Esauto-X--Demo-center-for-Spanish-automotive-industry)
+  - [Improvements of the EDC Connector to reduce headache of developers](Improvements-of-the-EDC-Connector-to-reduce-headache-of-developers)
 - Workshops / Tutorials
-  - [EDC Tutorial / Dataspace Connectivity](5-EDC-Tutorial-Dataspace-Connectivity)
-  - [PURIS](5-PURIS)
-  - [DPP & Industry Core](5-DPP---Industry-Core)
-  - [Develop a Chat App](5-Develop-a-Chat-App)
-  - [Manufactoring-X End-to-End Security in Dataspace](5-Manufactoring-X-End-to-End-Security-in-Dataspace)
-  - [ARENA2036-X](5-ARENA2036-X)
-  - [Construct-X](5-Construct-X)
-  - [Tractus-X Testbed](5-Tractus-X-Testbed)
+  - [EDC Tutorial / Dataspace Connectivity](EDC-Tutorial-Dataspace-Connectivity)
+  - [PURIS](PURIS)
+  - [DPP & Industry Core](DPP---Industry-Core)
+  - [Develop a Chat App](Develop-a-Chat-App)
+  - [Manufactoring-X End-to-End Security in Dataspace](Manufactoring-X-End-to-End-Security-in-Dataspace)
+  - [ARENA2036-X](ARENA2036-X)
+  - [Construct-X](Construct-X)
+  - [Tractus-X Testbed](Tractus-X-Testbed)
 - Challenges / Coding
-  - [Use Case Traceability in SEMICONDUCTOR-X and cross data spaces Responsible](5-Use-Case-Traceability-in-SEMICONDUCTOR-X-and-cross-data-spaces-Responsible)
+  - [Use Case Traceability in SEMICONDUCTOR-X and cross data spaces Responsible](Use-Case-Traceability-in-SEMICONDUCTOR-X-and-cross-data-spaces-Responsible)
 
 
 **Fourth Eclipse Tractus-X Community Days**
