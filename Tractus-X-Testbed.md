@@ -1,10 +1,11 @@
 ## Description
 
-TBD
+This workshop provides an in-depth look at the Proof of Concept (PoC) implementation for automating the standard validation process within the Catena-X ecosystem. Participants will learn how SDK services are leveraged, what infrastructure is required, and how business applications can be validated. The session includes a live demo and hands-on workshop with dummy services, showcasing how SDK services can be extended.
 
 ## Responsible, Contact Person
 
-- **Vorname Nachname** *Job Titel, Company*
+Adam Smierzchalski, DevOps-Testmanagement for Catena-X, doubleSlash
+Jaro Hartmann, DevOps-Testmanagement for Catena-X, doubleSlash
 
 ## Prerequisites/Requirements
 
@@ -12,10 +13,9 @@ TBD
 
 ## Challenges -> Description
 
-TBD
+In this workshop, we will discuss the difficulties in testing Catena-X standards automatically and explore what can be improved in the future. This will be structured as a brainstorming session, gathering potential improvements and ideas for automation.
+Additionally, participants will take part in a hands-on exercise to run SDK services locally and test against a dummy service, gaining practical experience with the validation process.
 
 ## Downloads and Useful Links
 
-- Link1
-- Link2
-- Link3
+- https://github.com/eclipse-tractusx/tractusx-sdk-services
