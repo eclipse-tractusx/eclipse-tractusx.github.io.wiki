@@ -4,7 +4,8 @@ TBD
 
 ## Responsible, Contact Person
 
-- **Vorname Nachname** *Job Titel, Company*
+- **Mathias Brunkow Moser** *Chief Software Architect, Catena-X Automotive Network e.V.*
+- **Carlos Diez Rodriguez** *Dataspace Consultant, LKS Next*
 
 ## Prerequisites/Requirements
 
