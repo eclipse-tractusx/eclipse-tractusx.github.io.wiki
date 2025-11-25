@@ -8,14 +8,12 @@ Eclipse Tractus-X Community Days serve as a platform for collaboration, innovati
 
 *Why should you participate in the Fourth Eclipse Tractus-X Community Days?*
 
-The **Fourth Eclipse Tractus-X Community Days** offer a unique platform to learn about the latest developments in open source projects, digital ecosystems and collaborative data exchange. Whether you are a developer, solution provider or product manager, the event has something to offer anyone interested in exploring technologies and innovations in this field. Here are some of the highlights of the event:
+The **Ffith Eclipse Tractus-X Community Days** offer a unique platform to learn about the latest developments in open source projects, digital ecosystems and collaborative data exchange. Whether you are a developer, solution provider or product manager, the event has something to offer anyone interested in exploring technologies and innovations in this field. Here are some of the highlights of the event:
 
 - **Practical workshops:** In hands-on programming sessions, participants have the opportunity to work with experts in the field using the Eclipse Tractus-X tools.
 - **Networking opportunities:** Participants meet colleagues and industry leaders from the Catena-X ecosystem to make valuable contacts.
 - **Opening keynote and developer panel:** You will hear from thought leaders who have pioneered open source collaborations in the automotive and manufacturing industries.
 - **Presentations:** Learn more about use cases, apps, KITs, publications and much more – even without programming knowledge.
-
-We are particularly pleased to welcome **Prof. Dr Boris Otto** this year! With his expertise in data management and digital platforms, he will provide valuable insights for the community.
 
 [Download the agenda](https://arena2036.de/files/FinaleBilder/05_Veranstaltungen/fifth_community_days/5th_cds_agenda.pdf)
 
