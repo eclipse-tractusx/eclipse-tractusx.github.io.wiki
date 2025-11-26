@@ -10,7 +10,6 @@
   - [EDC Tutorial / Dataspace Connectivity](EDC-Tutorial-Dataspace-Connectivity)
   - [PURIS](PURIS)
   - [DPP & Industry Core](DPP---Industry-Core)
-  - [Develop a Chat App](Develop-a-Chat-App)
   - [Manufactoring-X End-to-End Security in Dataspace](Manufactoring-X-End-to-End-Security-in-Dataspace)
   - [ARENA2036-X](ARENA2036-X)
   - [Construct-X](Construct-X)
