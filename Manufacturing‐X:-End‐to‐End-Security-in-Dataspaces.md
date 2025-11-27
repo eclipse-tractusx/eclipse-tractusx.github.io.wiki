@@ -1,0 +1,26 @@
+## Description
+
+Cybersecurity is the powertrain of Manufacturing-X, propelling trust, adoption, and global reach. Join us to discover how robust end-to-end security and CRA-aligned development can turn dataspaces into secure industrial ecosystems.
+
+* Session 1, 13:00-15:00:  Cybersecurity Business & Architecture view to increase impact & adoption (Co-Think).
+* Session 2, 15:30 – 17:30:  Implementing a Secure Product Development Lifecycle for Tractus-X towards CRA compliance (Pathfinding).
+
+## Responsible, Contact Person
+
+- **Haris Avgoustinos** *Semiconductor-X, M-X End2End Security*
+- **Dr. Pascal Birnstill** *Senior Scientist Industrielle Cybersicherheit, Fraunhofer IOSB*
+
+## Challenges
+
+In this workshop, we will work together across two sessions to analyze and develop:
+
+* the business impact of a high-grade cybersecurity architecture, especially in the context of NIS2 and CRA compliance
+* how a three-layer dataspace architecture, based on data criticality, can increase adoption and international reach
+* how Security-by-Design and a strong Secure Development Lifecycle (SDLC) can improve the Tractus-X open-source process toward Cyber Resilience Act compliance
+* how security risk management can be effectively implemented within an open-source development model such as Tractus-X
+
+## Downloads and Useful Links
+
+- Link1
+- Link2
+- Link3
