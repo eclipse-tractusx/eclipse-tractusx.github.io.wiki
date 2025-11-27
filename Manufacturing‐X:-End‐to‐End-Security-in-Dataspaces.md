@@ -21,6 +21,4 @@ In this workshop, we will work together across two sessions to analyze and devel
 
 ## Downloads and Useful Links
 
-- Link1
-- Link2
-- Link3
+- [Studie Wirtschaftsschutz 2025](https://www.bitkom.org/sites/main/files/2025-09/bitkom-pressekonferenz-wirtschaftsschutz-cybercrime.pdf)
