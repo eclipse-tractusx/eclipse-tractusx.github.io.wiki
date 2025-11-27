@@ -16,7 +16,7 @@ In this workshop, we will work together across two sessions to analyze and devel
 
 * the business impact of a high-grade cybersecurity architecture, especially in the context of NIS2 and CRA compliance
 * how a three-layer dataspace architecture, based on data criticality, can increase adoption and international reach
-* how Security-by-Design and a strong Secure Development Lifecycle (SDLC) can improve the Tractus-X open-source process toward alignment with the Cyber Resilience Act (CRA)
+* how Security-by-Design and a strong Secure Development Lifecycle (SDLC) based on IEC 62443-4-1 can improve the Tractus-X open-source process toward alignment with the Cyber Resilience Act (CRA)
 * how security risk management can be effectively implemented within an open-source development model such as Tractus-X
 
 ## Downloads and Useful Links
