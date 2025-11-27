@@ -1,6 +1,6 @@
 ## Description
 
-Cybersecurity is the powertrain of Manufacturing-X, propelling trust, adoption, and global reach. Join us to discover how robust end-to-end security and CRA-aligned development can turn dataspaces into secure industrial ecosystems.
+Cybersecurity is the powertrain of Catena-X & Manufacturing-X, propelling trust, adoption, and global reach. Join us to explore how robust end-to-end security and CRA-aligned Tractus-X development can increase international impact and strengthen the USP and added value for industrial companies.
 
 * Session 1, 13:00-15:00:  Cybersecurity Business & Architecture view to increase impact & adoption (Co-Think).
 * Session 2, 15:30 – 17:30:  Implementing a Secure Product Development Lifecycle for Tractus-X towards CRA compliance (Pathfinding).
