@@ -10,7 +10,7 @@ Cybersecurity is the powertrain of Catena-X & Manufacturing-X, propelling trust,
 - **Haris Avgoustinos** *Semiconductor-X, M-X End2End Security*
 - **Dr. Pascal Birnstill** *Senior Scientist Industrielle Cybersicherheit, Fraunhofer IOSB*
 
-## Challenges
+## Workshop
 
 In this workshop, we will work together across two sessions to analyze and develop:
 
