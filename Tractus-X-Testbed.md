@@ -26,3 +26,4 @@ Additionally, participants will take part in a hands-on exercise to run SDK serv
 ## Downloads and Useful Links
 
 - https://github.com/eclipse-tractusx/tractusx-sdk-services
+- https://github.com/ds-asmierzchalski/traceability-minimal-reference
