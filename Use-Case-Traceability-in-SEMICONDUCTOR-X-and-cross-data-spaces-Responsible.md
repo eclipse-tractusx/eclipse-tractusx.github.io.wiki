@@ -5,7 +5,7 @@ Tractus-X already provides a blueprint named Traceability KIT for a complete tra
 ## Responsible, Contact Person
 
 - **Tobias Kutzler** *Group Manager @ Fraunhofer IFF Magdeburg and Co-Lead SEMICONDUCTOR-X*
-- **Ingolf Gerhardt** *Doctoral Researcher @ HTWD University of Applied Sciences Dresden and System Architect SEMICONDUCTOR-X*
+- **Ingolf Gehrhardt** *Doctoral Researcher @ HTWD University of Applied Sciences Dresden and System Architect SEMICONDUCTOR-X*
 
 ## Prerequisites/Requirements
 
