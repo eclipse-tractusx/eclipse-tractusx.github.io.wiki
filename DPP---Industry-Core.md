@@ -9,6 +9,10 @@ Welcome to the DPP & Industry Core Hub workshop! In this session, you will learn
 
 ## Prerequisites/Requirements
 
+- Kubernetes
+- Minikube
+- Helm Chart
+
 TBD
 
 ## Challenges -> Description
