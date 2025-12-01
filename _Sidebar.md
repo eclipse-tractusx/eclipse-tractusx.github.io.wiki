@@ -12,7 +12,6 @@
   - [DPP & Industry Core](DPP---Industry-Core)
   - [Manufacturing-X End-to-End Security in Dataspace](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Manufacturing%E2%80%90X:-End%E2%80%90to%E2%80%90End-Security-in-Dataspaces)
   - [ARENA2036-X](ARENA2036-X)
-  - [Construct-X](Construct-X)
   - [Tractus-X Testbed](Tractus-X-Testbed)
 - Challenges / Coding
   - [Use Case Traceability in SEMICONDUCTOR-X and cross data spaces Responsible](Use-Case-Traceability-in-SEMICONDUCTOR-X-and-cross-data-spaces-Responsible)
