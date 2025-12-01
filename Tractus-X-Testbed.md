@@ -16,7 +16,8 @@ For the Hands-On parts, bring your laptop with:
 - IntelliJ IDEA (recommended) or any Java-compatible IDE
 - Git
 - Docker
-- Kubernetes and Helm
+- Local Kubernetes Cluster (usually part of Docker Desktop or Rancher Desktop)
+- Helm
 
 ## Challenges -> Description
 
