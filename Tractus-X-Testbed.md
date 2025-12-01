@@ -18,6 +18,7 @@ For the Hands-On parts, bring your laptop with:
 - Docker
 - Local Kubernetes Cluster (usually part of Docker Desktop or Rancher Desktop)
 - Helm
+- Bruno
 
 ## Challenges -> Description
 
