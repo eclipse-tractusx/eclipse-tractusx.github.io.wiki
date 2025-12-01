@@ -9,7 +9,14 @@ Jaro Hartmann, DevOps-Testmanagement for Catena-X, doubleSlash
 
 ## Prerequisites/Requirements
 
-TBD
+For the Hands-On parts, bring your laptop with:
+
+- JDK 17
+- Maven 3.8+
+- IntelliJ IDEA (recommended) or any Java-compatible IDE
+- Git
+- Docker
+- Kubernetes and Helm
 
 ## Challenges -> Description
 
