@@ -85,12 +85,12 @@ For our workstream, we mainly use the [`values-adopter-data-exchange.yaml`](http
 With this file, the following components are included:
 
 ```yaml
-centralidp:           enabled: true
+centralidp:              enabled: true
 managed-identity-wallet: enabled: true
-dataconsumerOne:      enabled: true
-tx-data-provider:     enabled: true
-dataconsumerTwo:      enabled: false
-pgadmin4:             enabled: true
+dataconsumerOne:         enabled: true
+tx-data-provider:        enabled: true
+dataconsumerTwo:         enabled: false
+pgadmin4:                enabled: true
 ```
 
 > **Note:**  
@@ -100,7 +100,7 @@ pgadmin4:             enabled: true
 ### Challenge 1 – "Your Own Dataspace"
 
 Try to set up your local dataspace and learn how the communication/transfer between two EDCs works.  
-The challenge is based on the [E2E adopter journey tutorial](https://tractus-x-community-days.github.io/eclipse-tractusx.github.io) and its deployment via the [Umbrella Helm Charts](https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/README.md).
+The challenge is based on the [E2E adopter journey tutorial](https://tractus-x-community-days.github.io/eclipse-tractusx.github.io) and its deployment via the [Umbrella Helm Charts](https://github.com/eclipse-tractusx/tractus-x-umbrella/tree/FIFTH_COMMUNITY_DAYS/docs).
 
 **Goals**
 - Getting familiar with Umbrella Helm Charts, Kubernetes, Minikube, and its dashboard  
