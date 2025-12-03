@@ -11,8 +11,11 @@ TBD
 TBD
 
 ## Challenges -> Description
-- 
+
+TBD
 
 ## Downloads and Useful Links
 
-- 
+- Link1
+- Link2
+- Link3
