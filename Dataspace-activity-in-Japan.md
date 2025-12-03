@@ -7,6 +7,9 @@ Dataspace Activity in Japan
 - **Shinji Nakadai** *CEO, Intent Exchange, Inc.*
 
 ## Prerequisites/Requirements
+- SAMM, RDF
+
+## Challenges -> Description
 - Building blocks for hybrid architecture (centralized + decentralized)
 - DiscoveryService for geographical services
 - Complementary combination of SAMM and LLM
