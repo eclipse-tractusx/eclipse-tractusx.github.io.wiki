@@ -100,10 +100,7 @@ Now they complete the full ecosystem workflow.
 A full OEM-style Catalog Part with accumulated PCF.
 
 
-TBD
-
 ## Downloads and Useful Links
 
-- Link1
-- Link2
-- Link3
+- [Industry Core Hub](https://github.com/eclipse-tractusx/industry-core-hub)
+- [Industry Core Hub - Submodel Creator Guide](https://github.com/eclipse-tractusx/industry-core-hub/blob/main/docs/user/SUBMODEL_CREATOR_GUIDE.md)
