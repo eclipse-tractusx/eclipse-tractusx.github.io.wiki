@@ -40,7 +40,7 @@ Each participant has one valid DPP created with the wizard.
 
 #### 1.2 – Create Tariffs (ICHUB – US Tariffs Information) *(Advanced / Optional if time)*  
 **Duration:** ~30 min  
-**Purpose:** Extend their Catalog Part with tariff information.
+**Purpose:** Extend their Catalog Part with tariff information. (See `Industry Core Hub - Submodel Creator Guide` below)
 
 **Activities:**
 - Access the US Tariffs module (ICHUB).
