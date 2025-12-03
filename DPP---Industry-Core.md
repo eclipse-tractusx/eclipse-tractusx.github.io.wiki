@@ -6,6 +6,7 @@ Welcome to the DPP & Industry Core Hub workshop! In this session, you will learn
 
 - **Mathias Brunkow Moser** *Chief Software Architect, Catena-X Automotive Network e.V.*
 - **Carlos Diez Rodriguez** *Dataspace Consultant, LKS Next*
+- **Joseba Alvaro Hernandez** *Dataspace Consultant, LKS Next*
 
 ## Prerequisites/Requirements
 
