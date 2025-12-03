@@ -7,15 +7,7 @@ Dataspace Activity in Japan
 - **Shinji Nakadai** *CEO, Intent Exchange, Inc.*
 
 ## Prerequisites/Requirements
-
-TBD
-
-## Challenges -> Description
-
-TBD
-
-## Downloads and Useful Links
-
-- Link1
-- Link2
-- Link3
+- Building blocks for hybrid architecture (centralized + decentralized)
+- DiscoveryService for geographical services
+- Complementary combination of SAMM and LLM
+- Application to autonomous mobility service
