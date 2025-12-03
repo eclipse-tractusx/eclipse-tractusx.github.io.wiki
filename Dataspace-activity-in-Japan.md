@@ -1,10 +1,10 @@
 ## Description
 
-TBD
+Dataspace Activity in Japan
 
 ## Responsible, Contact Person
 
-- **Vorname Nachname** *Job Titel, Company*
+- **Shinji Nakadai** *CEO, Intent Exchange, Inc.*
 
 ## Prerequisites/Requirements
 
