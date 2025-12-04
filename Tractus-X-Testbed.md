@@ -83,6 +83,6 @@ connector:
 ```
 
 ```sh
-helm upgrade --install dt-pull charts/dt-pull-service -f charts/t-pull-service/values-arena.yaml
+helm upgrade --install dt-pull charts/dt-pull-service -f charts/dt-pull-service/values-arena.yaml
 ```
 
