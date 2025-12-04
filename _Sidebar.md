@@ -8,7 +8,7 @@
   - [Improvements of the EDC Connector to reduce headache of developers](Improvements-of-the-EDC-Connector-to-reduce-headache-of-developers)
 - Workshops / Tutorials
   - [EDC Tutorial / Dataspace Connectivity](EDC-Tutorial-Dataspace-Connectivity)
-  - [PURIS](PURIS)
+  - [PURIS](PURIS), [Case Data](PURIS-Case-Data)
   - [DPP & Industry Core](DPP---Industry-Core)
   - [Manufacturing-X End-to-End Security in Dataspace](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Manufacturing%E2%80%90X:-End%E2%80%90to%E2%80%90End-Security-in-Dataspaces)
   - [ARENA2036-X](ARENA2036-X)
