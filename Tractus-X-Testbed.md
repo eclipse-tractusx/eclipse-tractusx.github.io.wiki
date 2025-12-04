@@ -86,3 +86,9 @@ connector:
 helm upgrade --install dt-pull charts/dt-pull-service -f charts/dt-pull-service/values-arena.yaml
 ```
 
+### Test
+```
+curl --request POST \
+  --url 'http://localhost:8000/test-cases/traceability/v1/check?counter_party_address=https%3A%2F%2Ftx-edc-1-controlplane-txcd.arena2036-x.de%2Fapi%2Fv1%2Fdsp&counter_party_id=BPNLA3600000TX01&job_id=4123413465&asset_id=' \
+  --header 'x-api-key: <secret>'
+```
