@@ -92,7 +92,7 @@ Table 2: *Overview of Participants relevant URLs*
 ## Credentials
 
 | NAME    | EDC & PURIS Backend Credential | PURIS Frontend Login-Mail | PURIS Frontend Password |
-| ------- | ------------------------------ | ------------------------- |
+| ------- | ------------------------------ | ------------------------- |------------------------ |
 | Atlas   | `atlas-p4ssw0rd`               | atlas@etx.de              | Atlas@etx-cd123         |
 | Belfast | `belfast-p4ssw0rd`             | belfast@etx.de            | Belfast@etx-cd123       |
 | Ceres   | `ceres-p4ssw0rd`               | ceres@etx.de              | Ceres@etx-cd123         |
