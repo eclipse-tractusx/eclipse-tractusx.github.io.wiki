@@ -66,7 +66,7 @@ helm upgrade --install test-orchestrator charts/test-orchestrator -f charts/test
 
 ### DT-Pull-Service
 
-`charts/t-pull-service/values-arena.yaml`
+`charts/dt-pull-service/values-arena.yaml`
 
 ```
 ingress:
