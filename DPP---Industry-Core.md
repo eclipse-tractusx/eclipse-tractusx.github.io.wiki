@@ -17,7 +17,7 @@ Welcome to the DPP & Industry Core Hub workshop! In this session, you will learn
 ## Challenges -> Description
 
 ### Challenge 1 — Create a DPP with the Wizard
-In this first challenge, everyone jumps in by creating a basic DPP using the wizard. Before starting, we take a quick moment to refresh what a DPP actually is, why it matters, and how it fits into the bigger picture. Then, each person goes through the wizard step by step until the DPP is ready and saved. Along the way, we chat about the usual mistakes people make and share small tips that make the process smoother.
+In this first challenge, everyone jumps in by creating a basic DPP using the wizard. Before starting, we take a quick moment to refresh what a DPP actually is, why it matters, and how it fits into the bigger picture. To access the wizard, you first need to enable the Eco Pass Kit — Provisioning feature. Once that’s done, each person goes through the wizard step by step until the DPP is completed and saved. Along the way, we chat about the usual mistakes people make and share small tips that make the process smoother.
 Once your DPP is created, don’t forget the final step: share it with the OEM so it can move forward in the process. The goal is simple—everyone should finish this challenge with one solid, valid DPP they created confidently and shared correctly.
 
 ### Challenge 2 — Switching to Consumer Mode
