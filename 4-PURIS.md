@@ -61,6 +61,10 @@ You will get one of the participants depending on the number of participants.
 
 Table 1: *Overview of Participants*
 
+> [!tip]
+>
+> Find the [Case Data here](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/PURIS-Case-Data)
+
 ### Relevant URLs
 
 The services follow a given name scheme. The naming scheme relevant for you can be seen in Table 2.
