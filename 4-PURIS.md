@@ -12,18 +12,13 @@ If you're fast, you can start working on deploying puris with the Umbrella Helm 
 
 ## Prerequisites/Requirements
 
-The following tools **MUST **be installed to participate: 
-
-- [Bruno client](https://www.usebruno.com/downloads) (Postman alternative)
+The following tools **MUST **be installed to participate: **NONE**
 
 To perform the extra tasks, the following tools **MUST** be installed:
 
-- Local kubernetes cluster such as [kind](https://kind.sigs.k8s.io/docs/user/quick-start/) or [minikube](https://kubernetes.io/de/docs/tasks/tools/install-minikube/)
-- [kubectl](https://kubernetes.io/de/docs/tasks/tools/)
-- [helm](https://helm.sh/docs/intro/install/)
-- [docker with docker compose](https://docs.docker.com/engine/install/)
+- [Bruno client](https://www.usebruno.com/downloads) (Postman alternative)
 
-*Note: We recommend a linux based operating system. This may also be run in the virtual machine.*
+*Note: When performing extra tasks, we recommend a linux based operating system. This may also be run in the virtual machine.*
 
 ## Challenges
 
@@ -36,7 +31,7 @@ Imagine you're a company in manufacturing that plays its part in the supply netw
 
 In today's challenge we provide prepared instances for two supply chains:
 
-You'll use bruno to do the following: 
+You'll use PURIS FOSS (or bruno) to do the following: 
 
 1. Setup master data (MAD) in a puris instance we provide to you
 2. Setup operational data (stocks, demands, delivery information, production plans) for your customer and supplier
@@ -47,22 +42,22 @@ You'll use bruno to do the following:
 
 ## Scenario
 
-![image](https://github.com/user-attachments/assets/e1fbc56d-13ea-4816-b3de-cba392eec0ec)
+<img width="1834" height="962" alt="image" src="https://github.com/user-attachments/assets/85705f39-c3f6-4085-96fd-5ad1da8b92cc" />
 
 ### Participants
 
 You will get one of the participants depending on the number of participants.
 
-| NAME                            | BPNL             | BPNS             | BPNA             |
-| ------------------------------- | ---------------- | ---------------- | ---------------- |
-| oem-b (OEM B)                   | BPNL00000003AVTH | BPNS000000815DMY | BPNA000000815DMY |
-| tier-a (Tier A)                 | BPNL00000003B2OM | BPNS00000003B2OM | BPNA00000003B2OM |
-| tier-b (Tier B)                 | BPNL00000003B5MJ | BPNS00000003B5MJ | BPNA00000003B5MJ |
-| tier-c (Tier C)                 | BPNL00000003CSGV | BPNS00000003CSGV | BPNA00000003CSGV |
-| sub-tier-a (Sub Tier A)         | BPNL00000003B3NX | BPNS00000003B3NX | BPNA00000003B3NX |
-| sub-tier-b (Sub Tier B)         | BPNL00000003AXS3 | BPNS00000003AXS3 | BPNA00000003AXS3 |
-| n-tier (N Tier)                 | BPNL00000003B0Q0 | BPNS00000003B0Q0 | BPNA00000003B0Q0 |
-| natural-rubber (Natural Rubber) | BPNL00000007OR16 | BPNS000000000001 | BPNA000000000001 |
+| NAME    | BPNL             | SITES            | ADDRESSES        | Difficulty |
+| ------- | ---------------- | ---------------- | ---------------- | ---------- |
+| Atlas   | BPNL000000000065 | BPNS0000000000WN | BPNA00000000084C | Easy+      |
+| Belfast | BPNL00000000015G | BPNS0000000001VY | BPNA00000000093N | Hard       |
+| Ceres   | BPNL00000000043D | BPNS0000000004TV | BPNA000000000C1K | Normal+    |
+| Delta   | BPNL00000000061Z | BPNS0000000006SH | BPNA00000003B0Q0 | Easy+      |
+| Bristol | BPNL00000000024R | BPNS0000000002V9 | BPNA000000000A2Y | Normal+    |
+| Cirrus  | BPNL00000000052O | BPNS0000000005T6 | BPNA000000000D0V | Easy       |
+| Caucho  | BPNL00000000071A | BPNS0000000007RS | BPNA000000000FYS | Normal     |
+| Dione   | BPNL000000000342 | BPNS0000000003UK | BPNA000000000B29 | Easy       |
 
 Table 1: *Overview of Participants*
 
@@ -70,20 +65,42 @@ Table 1: *Overview of Participants*
 
 The services follow a given name scheme. The naming scheme relevant for you can be seen in Table 2.
 
-| Service        | Scheme                                                                | Example                                                            |
-| -------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| EDC            | `https://edc-{{tier-name}}.community-days-fhg.tom-meyer.de`           | `https:/edc-sub-tier-a.community-days-fhg.tom-meyer.de`            |
-| PURIS Backend  | `https://puris-backend-{{tier-name}}.community-days-fhg.tom-meyer.de` | `https://puris-backend-sub-tier-a.community-days-fhg.tom-meyer.de` |
-| PURIS Frontend | `https://puris-{{tier-name}}.community-days-fhg.tom-meyer.de`         | `https://puris-sub-tier-b.community-days-fhg.tom-meyer.de`         |
+### Relevant URLs
 
-Table 2: *Overview of Services, their naming scheme and an example.*
+The services follow a given name scheme. The naming scheme relevant for you can be seen in Table 2.
 
-> Tips
+| NAME    | EDC (Connector) DSP URL                           | PURIS (Frontend) URL                           | PURIS (Backend) URL                                    | Login-Mail (Frontend) |
+| ------- | ------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------------ | --------------------- |
+| Atlas   | `https://edc-atlas.etx.isst.fraunhofer.de`        | `https://puris-atlas.etx.isst.fraunhofer.de`   | `https://puris-backend-atlas.etx.isst.fraunhofer.de`   | atlas@etx.de          |
+| Belfast | **`https://edc-belfast2.etx.isst.fraunhofer.de**` | `https://puris-belfast.etx.isst.fraunhofer.de` | `https://puris-backend-belfast.etx.isst.fraunhofer.de` | belfast@etx.de        |
+| Ceres   | `https://edc-ceres.etx.isst.fraunhofer.de`        | `https://puris-ceres.etx.isst.fraunhofer.de`   | `https://puris-backend-ceres.etx.isst.fraunhofer.de`   | ceres@etx.de          |
+| Delta   | `https://edc-delta.etx.isst.fraunhofer.de`        | `https://puris-delta.etx.isst.fraunhofer.de`   | `https://puris-backend-delta.etx.isst.fraunhofer.de`   | delta@etx.de          |
+| Bristol | `https://edc-bristol.etx.isst.fraunhofer.de`      | `https://puris-bristol.etx.isst.fraunhofer.de` | `https://puris-backend-bristol.etx.isst.fraunhofer.de` | bristol@etx.de        |
+| Cirrus  | `https://edc-cirrus.etx.isst.fraunhofer.de`       | `https://puris-cirrus.etx.isst.fraunhofer.de`  | `https://puris-backend-cirrus.etx.isst.fraunhofer.de`  | cirrus@etx.de         |
+| Caucho  | `https://edc-caucho.etx.isst.fraunhofer.de`       | `https://puris-caucho.etx.isst.fraunhofer.de`  | `https://puris-backend-caucho.etx.isst.fraunhofer.de`  | caucho@etx.de         |
+| Dione   | `https://edc-dione.etx.isst.fraunhofer.de`        | `https://puris-dione.etx.isst.fraunhofer.de`   | `https://puris-backend-dione.etx.isst.fraunhofer.de`   | dione@etx.de          |
+
+Table 2: *Overview of Participants relevant URLs*
+
+> [!tip]
 >
-> - Always start with a get and hover over the variables before posting.
-> - The PURIS backend hosts a swager-ui at `{{base-url}}/catena/swagger-ui/index.html`.
+> - Always start with a get and hover over the variables before creating (posting).
+> - **ORDER MATTERS DURING SETUP**: If the customer role created data first it makes sense to align with the supplier. Then retrigger information exchange from customer perspective and after finishing that refresh from supplier perspective.
+> - If you're using the Bruno collection, the PURIS backend hosts a swager-ui at `{{base-url}}/catena/swagger-ui/index.html`.
+>
 
-## Getting Started 
+## Getting Started
+
+You're now performing the Setup as a company admin. You'll need to do the following:
+
+- Setup Master Data (Material, Partner, Material Partner Relationship)
+- Provide Data (Manually via Materials dialog, via Bruno or via Excel Upload)
+
+If you're using the application, follow the [User Guide](https://github.com/eclipse-tractusx/puris/blob/5.0.0/docs/user/User_Guide.md) (you find it also in the application).
+
+<img width="960" height="499" alt="image" src="https://github.com/user-attachments/assets/90529131-4aef-4480-a974-3970017324af" />
+
+If you're using bruno, start as follows:
 
 1. Clone the [repository](https://github.com/eclipse-tractusx/puris)
 2. Navigate to `etx-community-days` ([this folder](https://github.com/eclipse-tractusx/puris/blob/main/etx-community-days))
