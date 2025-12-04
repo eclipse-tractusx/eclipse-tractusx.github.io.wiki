@@ -91,7 +91,7 @@ Table 2: *Overview of Participants relevant URLs*
 
 ## Getting Started
 
-> [!info]
+> [!note]
 >
 > Passwords are distributed onsite!
 >
