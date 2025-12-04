@@ -29,3 +29,60 @@ Additionally, participants will take part in a hands-on exercise to run SDK serv
 
 - https://github.com/eclipse-tractusx/tractusx-sdk-services
 - https://github.com/ds-asmierzchalski/traceability-minimal-reference
+
+## Installation
+
+### Test Orchestrator
+
+`charts/test-orchestrator/values-arena.yaml`
+
+```
+ingress:
+    enabled: false
+image:
+  pullPolicy: Always
+  tag: "latest"
+
+
+auth:
+  apiKey: 
+    key: "X-Api-Key"
+    value: "<secret>"
+
+dt_pull_service:
+  url: "http://dt-pull-dt-pull-service:8001"
+  auth:
+    apiKey: 
+      key: "X-Api-Key"
+      value: "<secret>"
+
+test_parameter:
+  sender_bpn: "BPNLA3600000TX02"
+```
+
+```sh
+helm upgrade --install test-orchestrator charts/test-orchestrator -f charts/test-orchestrator/values-arena.yaml
+```
+
+### DT-Pull-Service
+
+`charts/t-pull-service/values-arena.yaml`
+
+```
+ingress:
+    enabled: false
+auth:
+  apiKey: 
+    key: "X-Api-Key"
+    value: "<secret>"
+
+connector:
+  url: "https://tx-edc-2-controlplane-txcd.arena2036-x.de"
+  apiKey: "<secret>"
+  edrContext: "/management"
+```
+
+```sh
+helm upgrade --install dt-pull charts/dt-pull-service -f charts/t-pull-service/values-arena.yaml
+```
+
