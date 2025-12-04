@@ -36,3 +36,7 @@ For anyone who’s already comfortable with the basics, there’s a final challe
 
 - [Industry Core Hub](https://github.com/eclipse-tractusx/industry-core-hub)
 - [Industry Core Hub - Submodel Creator Guide](https://github.com/eclipse-tractusx/industry-core-hub/blob/main/docs/user/SUBMODEL_CREATOR_GUIDE.md)
+- ICHUB1/Supplier: https://frontend-ichub-1-txcd.arena2036-x.de/
+- ICHUB2/Supplier: https://frontend-ichub-2-txcd.arena2036-x.de/
+- ICHUB3/Supplier: https://frontend-ichub-3-txcd.arena2036-x.de/
+- ICHUB4/OEM: https://frontend-ichub-4-txcd.arena2036-x.de/
