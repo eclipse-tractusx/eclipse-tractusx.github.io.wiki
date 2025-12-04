@@ -34,7 +34,7 @@ If you're feeling ready for a bit more, the next challenge is to extend one of y
 
 - [Industry Core Hub](https://github.com/eclipse-tractusx/industry-core-hub)
 - [Industry Core Hub - Submodel Creator Guide](https://github.com/eclipse-tractusx/industry-core-hub/blob/main/docs/user/SUBMODEL_CREATOR_GUIDE.md)
-- ICHUB1/Supplier: https://frontend-ichub-1-txcd.arena2036-x.de/
-- ICHUB2/Supplier: https://frontend-ichub-2-txcd.arena2036-x.de/
-- ICHUB3/Supplier: https://frontend-ichub-3-txcd.arena2036-x.de/
-- ICHUB4/OEM: https://frontend-ichub-4-txcd.arena2036-x.de/
+- ICHUB1/Supplier(BPNLA3600000ICH1): https://frontend-ichub-1-txcd.arena2036-x.de/
+- ICHUB2/Supplier(BPNLA3600000ICH2): https://frontend-ichub-2-txcd.arena2036-x.de/
+- ICHUB3/Supplier(BPNLA3600000ICH3): https://frontend-ichub-3-txcd.arena2036-x.de/
+- ICHUB4/OEM(BPNLA3600000ICH4): https://frontend-ichub-4-txcd.arena2036-x.de/
