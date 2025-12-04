@@ -17,87 +17,19 @@ TBD
 
 ## Challenges -> Description
 
-### SECTION 1 — PROVIDER MODE (1 hour)
+### Challenge 1 — Create a DPP with the Wizard
+In this first challenge, everyone jumps in by creating a basic DPP using the wizard. Before starting, we take a quick moment to refresh what a DPP actually is, why it matters, and how it fits into the bigger picture. Then, each person goes through the wizard step by step until the DPP is ready and saved. Along the way, we chat about the usual mistakes people make and share small tips that make the process smoother. The goal here is simple: everyone should end up with one solid DPP created with confidence.
 
-**Objective:** Participants learn how to create data (DPPs, Catalog Parts, Tariffs) as Providers.
+### Challenge 2 — Add Tariffs (ICHUB – US Tariffs)
+If you're feeling ready for a bit more, the next challenge is to extend one of your Catalog Parts by adding Tariff information through ICHUB. Once you’ve created your Catalog Part and shared it with the OEM, your next challenge is to level it up by adding a US Tariff submodel. Just open the Submodel Creator inside that same Catalog Part and start building the tariff submodel there. Make sure the information feels right and fits what you’re trying to describe. When it all looks good, save it. This step is simply about getting comfortable adding extra layers of information to a product as it moves through the process.
 
----
 
-#### 1.1 – Create a DPP with the Wizard *(Mandatory – Basic)*  
-**Duration:** ~30 min  
-**Purpose:** Ensure everyone can create a basic DPP using the guided wizard.
+### Challenge 3 — Switching to Consumer Mode
+Now it’s time to change perspective. Instead of creating data, you get to see how others consume it. You scan a QR code from someone else’s Serialized DPP and explore what shows up. It’s a good moment to understand what details become visible, how everything is structured, and what someone on the “receiving end” actually experiences. After that, you try looking up Tariff information through Discovery by entering a Manufacturer ID and pulling in data created by others. This helps make sense of how Catalog Parts, Discovery, and Tariffs connect in real life.
 
-**Activities:**
-- Quick refresher on DPP concepts.
-- Step-by-step creation of a DPP using the wizard.
-- Validate and save the DPP.
-- Discuss common errors and best practices.
+### Challenge 4 — Advanced: Build a Car DPP with Accumulated PCF
+For anyone who’s already comfortable with the basics, there’s a final challenge. Here you take the OEM perspective and build a Catalog Part for a car. You pull in PCF coming from different component suppliers, stitch everything together, and make sure your part shows up correctly in Discovery. At the end, you share what you created so we can check how the full ecosystem flow comes together. This challenge ties all previous steps into one complete story: suppliers create data, OEMs combine it, and the final product becomes traceable and meaningful.
 
-**Outcome:**  
-Each participant has one valid DPP created with the wizard.
-
----
-
-#### 1.2 – Create Tariffs (ICHUB – US Tariffs Information) *(Advanced / Optional if time)*  
-**Duration:** ~30 min  
-**Purpose:** Extend their Catalog Part with tariff information. (See `Industry Core Hub - Submodel Creator Guide` below)
-
-**Activities:**
-- Access the US Tariffs module (ICHUB).
-- Add Tariff Information to an existing Catalog Part (in **DRAFT**).
-- Validate the data and save changes.
-
-**Outcome:**  
-A Catalog Part enriched with Tariff data (draft stage).
-
----
-
-### SECTION 2 — CONSUMER MODE (15 min)
-
-**Objective:** Participants switch roles and learn how to consume data created by others.  
-*(People who finish Section 1 early can start Section 2 immediately.)*
-
----
-
-#### 2.1 – Consume DPP (Serialized Part)
-
-**Activities:**
-- Scan a QR code from another participant’s Serialized DPP.
-- View and interpret the DPP details.
-
-**Outcome:**  
-Participants understand how Serialized DPPs are consumed and what data is visible.
-
----
-
-#### 2.2 – Consume Tariff Data via Discovery
-
-**Activities:**
-- Add a Manufacturer ID in Discovery.
-- Retrieve tariff information created by others.
-
-**Outcome:**  
-Participants can discover data shared by other companies and understand the relationship **Catalog Part ↔ Discovery ↔ Tariffs**.
-
----
-
-### SECTION 3 — ADVANCED (45 min)
-
-**Objective:** For participants who already understand the basics and consumption flow.  
-Now they complete the full ecosystem workflow.
-
----
-
-#### 3.1 – Create the DPP of a Car with Accumulated PCF (Catalog Part)
-
-**Activities:**
-- Create a Catalog Part for a car (OEM perspective).
-- Accumulate PCF from component suppliers.
-- Ensure the part is visible in Discovery.
-- Share it with the instructor.
-
-**Outcome:**  
-A full OEM-style Catalog Part with accumulated PCF.
 
 
 ## Downloads and Useful Links
