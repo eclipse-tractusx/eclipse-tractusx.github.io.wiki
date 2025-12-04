@@ -69,6 +69,11 @@ Table 1: *Overview of Participants*
 
 The services follow a given name scheme. The naming scheme relevant for you can be seen in Table 2.
 
+> [!warning]
+>
+> When adding a partners edc url, PLEASE APPEND THE PATH `api/v1/dsp`.
+>
+
 | NAME    | EDC (Connector) DSP URL                           | PURIS (Frontend) URL                           | PURIS (Backend) URL                                    | Login-Mail (Frontend) |
 | ------- | ------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------------ | --------------------- |
 | Atlas   | `https://edc-atlas.etx.isst.fraunhofer.de`        | `https://puris-atlas.etx.isst.fraunhofer.de`   | `https://puris-backend-atlas.etx.isst.fraunhofer.de`   | atlas@etx.de          |
