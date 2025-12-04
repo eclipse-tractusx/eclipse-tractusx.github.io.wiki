@@ -91,10 +91,17 @@ Table 2: *Overview of Participants relevant URLs*
 
 ## Getting Started
 
+> [!info]
+>
+> Passwords are distributed onsite!
+>
+
 You're now performing the Setup as a company admin. You'll need to do the following:
 
 - Setup Master Data (Material, Partner, Material Partner Relationship)
 - Provide Data (Manually via Materials dialog, via Bruno or via Excel Upload)
+
+If you're using the application, follow the [User Guide](https://github.com/eclipse-tractusx/puris/blob/5.0.0/docs/user/User_Guide.md) (you find it also in the application). You can login via frontend url (see `table 2`) or via our [portal (https://portal.etx.isst.fraunhofer.de)](https://portal.etx.isst.fraunhofer.de) using the company name and the login mail.
 
 If you're using the application, follow the [User Guide](https://github.com/eclipse-tractusx/puris/blob/5.0.0/docs/user/User_Guide.md) (you find it also in the application).
 
