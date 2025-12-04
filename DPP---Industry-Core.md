@@ -12,8 +12,7 @@ Welcome to the DPP & Industry Core Hub workshop! In this session, you will learn
 
 - A laptop with browser!
 - Lots of motivation!
-
-TBD
+- And a bit of patience — it *is* a challenge!
 
 ## Challenges -> Description
 
