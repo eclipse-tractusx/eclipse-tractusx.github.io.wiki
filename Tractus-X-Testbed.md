@@ -54,7 +54,7 @@ dt_pull_service:
   auth:
     apiKey: 
       key: "X-Api-Key"
-      value: "<secret>"
+      value: "<dt-pull-secret>"
 
 test_parameter:
   sender_bpn: "BPNLA3600000TX02"
@@ -74,7 +74,7 @@ ingress:
 auth:
   apiKey: 
     key: "X-Api-Key"
-    value: "<secret>"
+    value: "<dt-pull-secret>"
 
 connector:
   url: "https://tx-edc-2-controlplane-txcd.arena2036-x.de"
