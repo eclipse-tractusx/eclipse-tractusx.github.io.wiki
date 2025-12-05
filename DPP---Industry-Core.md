@@ -1,5 +1,7 @@
 ## Description
 
+SHORT CUT: https://github.com/eclipse-tractusx/sldt-semantic-models/blob/main/io.catenax.generic.digital_product_passport/6.1.0/gen/DigitalProductPassport.json
+
 Welcome to the DPP & Industry Core Hub workshop! In this session, you will learn how to upload a DPP submodel, transfer it to the DTR, and successfully exchange DPPs with others—all within the Industry Core Hub environment. You will also use the Connector and Discovery Services to enable secure data exchange and efficient discovery of assets across the dataspace.
 
 ## Responsible, Contact Person
