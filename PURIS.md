@@ -94,21 +94,6 @@ Table 2: *Overview of Participants relevant URLs*
 > - If you're using the Bruno collection, the PURIS backend hosts a swager-ui at `{{base-url}}/catena/swagger-ui/index.html`.
 >
 
-## Credentials
-
-| NAME    | EDC & PURIS Backend Credential | PURIS Frontend Login-Mail | PURIS Frontend Password |
-| ------- | ------------------------------ | ------------------------- |------------------------ |
-| Atlas   | `atlas-p4ssw0rd`               | atlas@etx.de              | Atlas@etx-cd123         |
-| Belfast | `belfast-p4ssw0rd`             | belfast@etx.de            | Belfast@etx-cd123       |
-| Ceres   | `ceres-p4ssw0rd`               | ceres@etx.de              | Ceres@etx-cd123         |
-| Delta   | `delta-p4ssw0rd`               | delta@etx.de              | Delta@etx-cd123         |
-| Bristol | `bristol-p4ssw0rd`             | bristol@etx.de            | Bristol@etx-cd123       |
-| Cirrus  | `cirrus-p4ssw0rd`              | cirrus@etx.de             | Cirrus@etx-cd123        |
-| Caucho  | `caucho-p4ssw0rd`              | caucho@etx.de             | Caucho@etx-cd123        |
-| Dione   | `dione-p4ssw0rd`               | dione@etx.de              | Dione@etx-cd123         |
-
-Table 3: *Overview of Credentials*
-
 ## Getting Started
 
 > [!note]
