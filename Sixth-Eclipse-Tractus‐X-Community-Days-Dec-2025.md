@@ -2,11 +2,11 @@ Eclipse Tractus-X Community Days serve as a platform for collaboration, innovati
 ecosystem. Building on the success of previous events, these days bring together industry leaders, developers, and open
 source enthusiasts to shape the future of digital transformation.
 
-![image](https://github.com/user-attachments/assets/b9d871a5-bfb0-4132-a175-9a03906554a1)
+<img width="785" height="233" alt="image" src="https://github.com/user-attachments/assets/916107ae-6b27-4d48-a02e-beec30cc2415" />
 
 **Supported by**
 
-![image](https://github.com/user-attachments/assets/dec302aa-9f2f-41a6-8dfa-f59e74cf341b)
+<img width="1576" height="409" alt="image" src="https://github.com/user-attachments/assets/78ccbaa0-baf1-4865-ab8c-2a700a0622da" />
 
 **Making Data Spaces Work – Together**
 
