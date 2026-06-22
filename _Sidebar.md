@@ -63,7 +63,7 @@
 - [Automate KIT documentation update](Automate-KIT-documentation-update)
 - [How to create a KIT website](How-to-create-a-KIT-website%3F)
 - [KIT Artefacts](KIT-Artefacts)
-- [Understanding our multi instance and versioning behaviour](Understanding-our-multi-instance-and-versioning-behaviour)
+- [Understanding our multi instance and versioning behaviour](4-Understanding-our-multi-instance-and-versioning-behaviour)
 
 **Working with the Webpage**
 - [Creating an open API documentation](Creating-an-open-API-documentation)
