@@ -63,7 +63,7 @@ Table 1: *Overview of Participants*
 
 > [!tip]
 >
-> Find the [Case Data here](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/PURIS-Case-Data)
+> Find the [Case Data here](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/5-PURIS-Case-Data)
 
 ### Relevant URLs
 

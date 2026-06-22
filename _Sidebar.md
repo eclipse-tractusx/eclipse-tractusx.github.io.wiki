@@ -1,20 +1,45 @@
-**Fifth Eclipse Tractus-X Community Days**
-- [Welcome](Fifth-Eclipse-Tractus‐X-Community-Days-Dec-2025)
+**Six Eclipse Tractus-X Community Days**
+- [Welcome](Sixth-Eclipse-Tractus‐X-Community-Days-Dec-2025)
+- [Kick-Off](Kick-Off-Joint-Talk-ARENA2036-Catena-X-IDSA)
+- [Keynote](Keynote-AI-in-Data-Spaces)
+- [M-X-Panel](M-X-Panel)
 - Business Perspective
-  - [Synergies between Tractus-X and the Eclipse Dataspace Working Group](Synergies-between-Tractus-X-and-the-Eclipse-Dataspace-Working-Group) 
-  - [Joining forces Spain and ARENA2036](Joining-forces-Spain-and-ARENA2036)
-  - [Dataspace activity in Japan](Dataspace-activity-in-Japan)
-  - [LKS Next Esauto-X: Demo center for Spanish automotive industry](LKS-Next-Esauto-X--Demo-center-for-Spanish-automotive-industry)
-  - [Improvements of the EDC Connector to reduce headache of developers](Improvements-of-the-EDC-Connector-to-reduce-headache-of-developers)
+  - [Dataspace Standards, what’s new on EDWG, ISO/IEC and CEN/CENELEC](Dataspace-Standards-what-new-on-EDWG-ISO-IEC-and-CEN-CENELEC)
+  - [ESAUTO-X: The access point to Catena-X for the Spanish Automotive Industry](ESAUTO-X-The-access-point-to-Catena-X-for-the-Spanish-Automotive-Industry)
+  - [Cross-Dataspace Governance and Security](Cross-Dataspace-Governance-and_Security)
+  - [The Construct-X Dataspace](The-Construct-X-Dataspace)
+  - [Test Koncept, nextleveltesting](Test-Koncept-nextleveltesting)
+  - [EU Digital Battery Passport: from regulation to implementation](EU-Digital-Battery-Passport-from-regulation-to-implementation)
+  - [Cross dataspace data exchange btw chem-x semi-x and decid4eco](Cross-dataspace-data-exchange-btw-chem-x-semi-x-and-decid4eco)
 - Workshops / Tutorials
   - [EDC Tutorial / Dataspace Connectivity](EDC-Tutorial-Dataspace-Connectivity)
-  - [PURIS](PURIS), [Case Data](PURIS-Case-Data)
-  - [DPP & Industry Core](DPP---Industry-Core)
-  - [Manufacturing-X End-to-End Security in Dataspace](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/wiki/Manufacturing%E2%80%90X:-End%E2%80%90to%E2%80%90End-Security-in-Dataspaces)
-  - [ARENA2036-X](ARENA2036-X)
-  - [Tractus-X Testbed](Tractus-X-Testbed)
+  - [Identity Hub](Identity-Hub)
+  - [Manufacturing-X End-to-End Security in Dataspaces](Manufacturing‐X-End‐to‐End-Security-in-Dataspaces)
+  - [Build your own dataplane for EDC-V2](Build-your-own-dataplane-for-EDC-V2)
+  - [ARENA2036-X E2E Data Exchange](ARENA2036-X-E2E-Data-Exchange)
+  - [DPP & Industry Core Hub](DPP-Industry-Core-Hub)
+  - [Agentic Data Space Railway-X](Agentic-Data-Space-Railway-X)
+  - [TC4M Modelling and DPP](TC4M-Modelling-and-DPP)
+- Hands-on
+  - [Navigating an ecosystem of multiple Dataspaces](Navigating-an-ecosystem-of-multiple-Dataspaces)
+
+**Fifth Eclipse Tractus-X Community Days**
+- [Welcome](5-Fifth-Eclipse-Tractus‐X-Community-Days-Dec-2025)
+- Business Perspective
+  - [Synergies between Tractus-X and the Eclipse Dataspace Working Group](5-Synergies-between-Tractus-X-and-the-Eclipse-Dataspace-Working-Group) 
+  - [Joining forces Spain and ARENA2036](5-Joining-forces-Spain-and-ARENA2036)
+  - [Dataspace activity in Japan](5-Dataspace-activity-in-Japan)
+  - [LKS Next Esauto-X: Demo center for Spanish automotive industry](5-LKS-Next-Esauto-X--Demo-center-for-Spanish-automotive-industry)
+  - [Improvements of the EDC Connector to reduce headache of developers](5-Improvements-of-the-EDC-Connector-to-reduce-headache-of-developers)
+- Workshops / Tutorials
+  - [EDC Tutorial / Dataspace Connectivity](5-EDC-Tutorial-Dataspace-Connectivity)
+  - [PURIS](5-PURIS), [Case Data](5-PURIS-Case-Data)
+  - [DPP & Industry Core](5-DPP---Industry-Core)
+  - [Manufacturing-X End-to-End Security in Dataspace](5-Manufacturing‐X-End‐to‐End-Security-in-Dataspaces.md)
+  - [ARENA2036-X](5-ARENA2036-X)
+  - [Tractus-X Testbed](5-Tractus-X-Testbed)
 - Challenges / Coding
-  - [Use Case Traceability in SEMICONDUCTOR-X and cross data spaces Responsible](Use-Case-Traceability-in-SEMICONDUCTOR-X-and-cross-data-spaces-Responsible)
+  - [Use Case Traceability in SEMICONDUCTOR-X and cross data spaces Responsible](5-Use-Case-Traceability-in-SEMICONDUCTOR-X-and-cross-data-spaces-Responsible)
 
 
 **Fourth Eclipse Tractus-X Community Days**
