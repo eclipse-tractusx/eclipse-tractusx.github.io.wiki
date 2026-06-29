@@ -25,4 +25,4 @@ none
 - [SEMICONDUCTOR-X project website](https://www.semiconductor-x.com)
 - [CHEM-X](https://www.chem-x.de)
 - [Decide4Eco](https://www.decide4eco.de/en/)
-- [Factory-X]()w
+- [Factory-X](https://factory-x.org)
