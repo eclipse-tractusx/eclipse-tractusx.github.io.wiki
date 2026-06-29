@@ -1,21 +1,13 @@
 ## Description
 
-TBD
+The talk will give an overview of the Construct-X data space.
+
+Please review the [Construct-X GitHub Organisation](https://github.com/project-construct-x/) for further details.
 
 ## Responsible, Contact Person
 
-- **Vorname Nachname** *Job Titel, Company*
+- **Malte Hellmeier** *Researcher, Fraunhofer ISST*
 
 ## Prerequisites/Requirements
 
-TBD
-
-## Challenges -> Description
-
-TBD
-
-## Downloads and Useful Links
-
-- Link1
-- Link2
-- Link3
+None.
