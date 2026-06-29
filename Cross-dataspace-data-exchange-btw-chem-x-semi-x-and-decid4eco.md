@@ -12,18 +12,17 @@ The session will demonstrate how organizations can participate in multiple data 
 
 ## Responsible, Contact Person
 
-- **Vorname Nachname** *Job Titel, Company*
+- **Tobias Kutzler** *Group Manager @ Fraunhofer IFF and Co-Lead @ SEMICONDUCTOR-X*
+- **Ingolf Gerhard** *Doctoral Researcher @ HTW Dresden nd System Architect @ SEMICONDUCTOR-X*
+
 
 ## Prerequisites/Requirements
 
-TBD
-
-## Challenges -> Description
-
-TBD
+none
 
 ## Downloads and Useful Links
 
-- Link1
-- Link2
-- Link3
+- [SEMICONDUCTOR-X project website](https://www.semiconductor-x.com)
+- [CHEM-X](https://www.chem-x.de)
+- [Decide4Eco](https://www.decide4eco.de/en/)
+- [Factory-X]()w
