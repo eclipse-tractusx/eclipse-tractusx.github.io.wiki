@@ -42,11 +42,9 @@ For the workshop you should download the editors and SDK beforehand
 
 ## More useful links
 
-[ESMF](https://eclipse-esmf.github.io/esmf-documentation/index.html)
-
-[SAMM AAS Mapping](https://eclipse-esmf.github.io/esmf-developer-guide/tooling-guide/java-aspect-tooling.html#mapping-aas)
-
-[Specifications Asset Administration Shell](https://admin-shell-io.github.io/aas-specs-antora/)
+- [ESMF](https://eclipse-esmf.github.io/esmf-documentation/index.html)
+- [SAMM AAS Guideline](http://industrialdigitaltwin.io/aas-guides-antora/AAS_SAMM_Guideline/1.0/imprint.html)
+- [Specifications Asset Administration Shell](https://admin-shell-io.github.io/aas-specs-antora/)
 
 ## Slides from the Workshop
 
