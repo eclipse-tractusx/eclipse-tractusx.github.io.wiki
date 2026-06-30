@@ -17,7 +17,7 @@
   - [Manufacturing-X End-to-End Security in Dataspaces](Manufacturing‐X-End‐to‐End-Security-in-Dataspaces)
   - [Build your own dataplane for EDC-V2](Build-your-own-dataplane-for-EDC-V2)
   - [ARENA2036-X E2E Data Exchange](ARENA2036-X-E2E-Data-Exchange)
-  - [DPP & Industry Core Hub](DPP-Industry-Core-Hub)
+  - [Industry Core Hub](Industry-Core-Hub)
   - [Agentic Data Space Railway-X](Agentic-Data-Space-Railway-X)
   - [TC4M Modelling and DPP](TC4M-Modelling-and-DPP)
 - Hands-on
