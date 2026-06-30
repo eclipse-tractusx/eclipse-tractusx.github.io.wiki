@@ -48,6 +48,4 @@ For the workshop you should download the editors and SDK beforehand
 
 ## Slides from the Workshop
 
-[Tractus-X CommunityDays Workshop.pdf](https://github.com/user-attachments/files/20798868/Tractus-X.CommunityDays.Workshop.pdf)
-
-[Tractus-X Days 2025-05 AASX Package Explorer.pdf](https://github.com/user-attachments/files/20862325/Tractus-X.Days.2025-05.AASX.Package.Explorer.pdf)
+Will be added afterwords.
