@@ -11,7 +11,7 @@ We are offering business experts, sustainability managers, and interested newcom
 ## Responsible, Contact Person
 
 - **Niko D’Agostino** *Programme Director, Circulor*
-- **Johann Schuetz** *Senior Expert Standardization, Semantics Manager, Catena-X Automotive Network e.V.*
+- **Johann Schuetz** *Expert Standardization / Semantics Manager, Catena-X Automotive Network e.V.*
 
 ***
 
