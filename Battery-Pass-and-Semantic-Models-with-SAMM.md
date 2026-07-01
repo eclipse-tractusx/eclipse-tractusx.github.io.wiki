@@ -51,7 +51,7 @@ For the workshop you should download the editors and SDK beforehand
 - [DIN DKE Spec 99100 Battery Pass Data Requirements](https://www.dinmedia.de/de/technische-regel/din-dke-spec-99100/385692321)
 - [JTC24 compliant AAS Meta Model Mapping](https://industrialdigitaltwin.io/aas-specifications/IDTA-01001/v3.2/annex/dpp.html)
 - [IDTA Battery Passport Use Case Guideline](https://industrialdigitaltwin.org/en/wp-content/uploads/sites/2/2026/02/IDTA_Catena-X_Guideline_Digital_Battery_Passport.pdf)
-- [ CATENA-X Stabdard CX-160-BatteryPassport](https://catenax-ev.github.io/docs/next/standards/CX-0160-BatteryPassport)
+- [ CATENA-X Standard CX-160-BatteryPassport](https://catenax-ev.github.io/docs/next/standards/CX-0160-BatteryPassport)
  
 ## Slides from the Workshop
 
