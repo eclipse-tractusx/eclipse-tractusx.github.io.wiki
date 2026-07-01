@@ -45,10 +45,14 @@ For the workshop you should download the editors and SDK beforehand
 - [Eclipse Semantic Modelling Framework ESMF](https://eclipse-esmf.github.io/esmf-documentation/index.html)
 - [SAMM AAS Guideline](http://industrialdigitaltwin.io/aas-guides-antora/AAS_SAMM_Guideline/1.0/imprint.html)
 - [Specifications Asset Administration Shell](https://admin-shell-io.github.io/aas-specs-antora/)
+### Battery Passport Models and Semantics
 - [IDTA Submodel Template (SMT) Repository Repository](https://smt-repo.admin-shell-io.com/)
-- [Github Repository for Battery Passport SMTs:](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Digital%20Battery%20Passport) 
+- [Github Repository for Battery Passport SMTs](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Digital%20Battery%20Passport) 
+- [DIN DKE Spec 99100 Battery Pass Data Requirements](https://www.dinmedia.de/de/technische-regel/din-dke-spec-99100/385692321)
+- [JTC24 compliant AAS Meta Model Mapping](https://industrialdigitaltwin.io/aas-specifications/IDTA-01001/v3.2/annex/dpp.html)
+- [IDTA Battery Passport Use Case Guideline](https://industrialdigitaltwin.org/en/wp-content/uploads/sites/2/2026/02/IDTA_Catena-X_Guideline_Digital_Battery_Passport.pdf)
+- [ CATENA-X Stabdard CX-160-BatteryPassport](https://catenax-ev.github.io/docs/next/standards/CX-0160-BatteryPassport)
  
-
 ## Slides from the Workshop
 
 Will be added afterwords.
