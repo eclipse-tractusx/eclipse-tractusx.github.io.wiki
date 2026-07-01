@@ -42,9 +42,12 @@ For the workshop you should download the editors and SDK beforehand
 
 ## More useful links
 
-- [ESMF](https://eclipse-esmf.github.io/esmf-documentation/index.html)
+- [Eclipse Semantic Modelling Framework ESMF](https://eclipse-esmf.github.io/esmf-documentation/index.html)
 - [SAMM AAS Guideline](http://industrialdigitaltwin.io/aas-guides-antora/AAS_SAMM_Guideline/1.0/imprint.html)
 - [Specifications Asset Administration Shell](https://admin-shell-io.github.io/aas-specs-antora/)
+- [IDTA Submodel Template (SMT) Repository Repository](https://smt-repo.admin-shell-io.com/)
+- [Github Repository for Battery Passport SMTs:](https://github.com/admin-shell-io/submodel-templates/tree/main/published/Digital%20Battery%20Passport) 
+ 
 
 ## Slides from the Workshop
 
