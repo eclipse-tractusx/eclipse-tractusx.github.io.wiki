@@ -19,7 +19,7 @@
   - [ARENA2036-X E2E Data Exchange](ARENA2036-X-E2E-Data-Exchange)
   - [Industry Core Hub](Industry-Core-Hub)
   - [Agentic Data Space Railway-X](Agentic-Data-Space-Railway-X)
-  - [TC4M Modelling and DPP](TC4M-Modelling-and-DPP)
+  - [Battery Pass and Semantic Models with SAMM](Battery-Pass-and-Semantic-Models-with-SAMM)
 - Hands-on
   - [Navigating an ecosystem of multiple Dataspaces](Navigating-an-ecosystem-of-multiple-Dataspaces)
 
