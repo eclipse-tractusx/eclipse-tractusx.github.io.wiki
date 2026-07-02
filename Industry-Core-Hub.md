@@ -85,14 +85,6 @@ Your ticket tells you which deployment is your Consumer and which is your Provid
 
 Recommended: open your Provider instance in one tab and your Consumer instance in another, and keep both open for the whole workshop.
 
-### First steps on each deployment (once per deployment)
-
-Before you can share anything, register your counterpart as a Business Partner on both deployments:
-
-1. Go to **Contact List** (left sidebar) and click **Create Contact**.
-2. Fill in **Partner Name** and **Partner BPNL** (the BPNL of the other deployment in your pair — a coach will provide the BPNLs).
-3. Save. Repeat on the other deployment so each side knows the other.
-
 ### Feedback form
 
 Keep the feedback form open in a separate tab for the whole workshop. Use it to report, at any time:
@@ -271,10 +263,10 @@ To create a certificate: **Certificate Management** (`/certificates`) → **Uplo
 - [PCF KIT User Guide — full step-by-step tutorial](https://github.com/eclipse-tractusx/industry-core-hub/blob/Sixth-Community-Days/docs/user/PCF_KIT_GUIDE.md)
 - [CCM KIT User Guide — full step-by-step tutorial](https://github.com/eclipse-tractusx/industry-core-hub/blob/Sixth-Community-Days/docs/user/CCM_KIT_GUIDE.md)
 
-- Deployment 1: https://ichub1-ichub-frontend.txcd.arena2036.app/
-- Deployment 2: https://ichub2-ichub-frontend.txcd.arena2036.app/
-- Deployment 3: https://ichub3-ichub-frontend.txcd.arena2036.app/
-- Deployment 4: https://ichub4-ichub-frontend.txcd.arena2036.app/
+- Deployment 1: https://ichub1-ichub-frontend.txcd.arena2036.app/ (ICHUB1: BPNL00000000015G)
+- Deployment 2: https://ichub2-ichub-frontend.txcd.arena2036.app/ (ICHUB2: BPNL00000000024R)
+- Deployment 3: https://ichub3-ichub-frontend.txcd.arena2036.app/ (ICHUB3: BPNL000000000342)
+- Deployment 4: https://ichub4-ichub-frontend.txcd.arena2036.app/ (ICHUB4: BPNL00000000043D)
 
 
 - Feedback form: https://forms.office.com/e/xt24R7Wi6a
