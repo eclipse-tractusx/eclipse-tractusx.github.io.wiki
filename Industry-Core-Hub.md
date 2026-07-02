@@ -214,7 +214,7 @@ For each scenario, create the certificate with your ID as the name and the suffi
 
 To create a certificate: **Certificate Management** (`/certificates`) → **Upload Certificate** → 3-step wizard: (1) **Certificate Type**, **Name** and **Issuer**, (2) **Valid From** and other validity fields, (3) upload your **PDF**. Pick any certificate type you like.
 
-PreRequisites:
+Prerequisites:
 - Enable the **Certificate Management** by clicking the '+' icon, then navigating to **CCM KIT** → **Certificate Management**.
 - Enable the **CCM Provision Management** by clicking the '+' icon, then navigating to **CCM KIT** → **CCM Provision Management**.
 - Enable the **CCM Consumption** by clicking the '+' icon, then navigating to **CCM KIT** → **CCM Consumption**.
