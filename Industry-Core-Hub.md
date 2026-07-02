@@ -158,14 +158,15 @@ Reminder: name every part with your ID (for example `001-alice-wheel`).
 #### ![Consumer](https://img.shields.io/badge/CONSUMER-15803d?style=flat-square) Create the part and request the subpart
 
 1. On your consumer deployment, go to **Catalog Parts** and **Create Catalog Part** identifiable with your ID (for example `001-alice-wheel`). Register it.
-2. Go to **PCF Precalculation** (`/pcf/precalculation`).
-3. Type your **Manufacturer Part ID** in the search field and click **Calculate PCF** to select the part.
-4. Click **Add Subpart Relation**. In the dialog enter:
+2. Enable the **PCF Precalculation** by clicking the '+' icon, then navigating to **PCF KIT** → **PCF Precalculation**.
+3. Go to **PCF Precalculation** (`/pcf/precalculation`).
+4. Type your **Manufacturer Part ID** in the search field and click **Calculate PCF** to select the part.
+5. Click **Add Subpart Relation**. In the dialog enter:
    - **Supplier BPN**: the BPNL of your provider deployment.
    - **Manufacturer Part ID**: the subpart you want (for example `001-alice-rim`).
-5. Click **Add Subpart Relation** to confirm. The subpart appears with status **Pending**.
-6. Click the **Request PCF** button on that subpart.
-7. Check: the subpart request reaches status **Delivered** (it may pass through *sending* and *awaiting response* first).
+6. Click **Add Subpart Relation** to confirm. The subpart appears with status **Pending**.
+7. Click the **Request PCF** button on that subpart.
+8. Check: the subpart request reaches status **Delivered** (it may pass through *sending* and *awaiting response* first).
 
 #### ![Provider](https://img.shields.io/badge/PROVIDER-1d4ed8?style=flat-square) Accept the request
 
