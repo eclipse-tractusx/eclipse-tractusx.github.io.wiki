@@ -170,12 +170,13 @@ Reminder: name every part with your ID (for example `001-alice-wheel`).
 
 #### ![Provider](https://img.shields.io/badge/PROVIDER-1d4ed8?style=flat-square) Accept the request
 
-1. On your provider deployment, go to **PCF Requests** (`/pcf/requests`).
-2. Check: you have received a **Pending** request for the subpart the consumer defined (`001-alice-rim`).
-3. If you cannot accept it yet, it is because you have not published PCF data for that subpart:
+1. Enable the **PCF Requests** and **PCF Management** by clicking the '+' icon, then navigating to **PCF KIT** → **PCF Requests**, **PCF Management**.
+2. On your provider deployment, go to **PCF Requests** (`/pcf/requests`).
+3. Check: you have received a **Pending** request for the subpart the consumer defined (`001-alice-rim`).
+4. If you cannot accept it yet, it is because you have not published PCF data for that subpart:
    - Go to **Catalog Parts** and create a part named exactly like the requested subpart (`001-alice-rim`). Register it.
    - Go to **PCF Management** (`/pcf/management`), search that part, click **Upload PCF Data** and complete the **Dual PCF Creation (v9.0.0 + v7.0.0)** wizard (validate both versions, then **Save Both PCFs**).
-4. Back in **PCF Requests**, click **Accept** on the request.
+5. Back in **PCF Requests**, click **Accept** on the request.
 
 #### ![Consumer](https://img.shields.io/badge/CONSUMER-15803d?style=flat-square) Receive the data
 
