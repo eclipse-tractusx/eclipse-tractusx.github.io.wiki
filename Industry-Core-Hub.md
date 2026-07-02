@@ -142,7 +142,7 @@ Reminder: name every part with your ID (for example `001-alice-wheel`).
 3. Click **Create**.
 4. On the new part card, click **Register part** (registers the digital twin).
 5. Click **Share part**, select your partner (your consumer deployment's BPNL) and confirm.
-6. Open the part's **View Details**, go to the **Submodels** section and click **Create Submodel**.
+6. Open the part's **View Details**, go to the **Submodels** section and click **New Submodel**.
 7. Choose the **PCF** schema, fill it in and save. The PCF submodel is now attached to your shared part.
 
 #### ![Consumer](https://img.shields.io/badge/CONSUMER-15803d?style=flat-square) Discover and read the PCF
