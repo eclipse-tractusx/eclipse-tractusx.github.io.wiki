@@ -279,5 +279,10 @@ Or scan the QR code above:
        width="250" />
 </p>
 
+--- 
 
+Helping Resources
+
+- PCF V7 json: https://github.com/eclipse-tractusx/sldt-semantic-models/blob/main/io.catenax.pcf/7.0.0/gen/Pcf.json
+- PCF V9 json: https://github.com/eclipse-tractusx/sldt-semantic-models/blob/main/io.catenax.pcf/9.0.0/gen/Pcf.json
 
