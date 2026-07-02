@@ -267,7 +267,20 @@ To create a certificate: **Certificate Management** (`/certificates`) → **Uplo
 
 - [Industry Core Hub repository (Sixth-Community-Days branch)](https://github.com/eclipse-tractusx/industry-core-hub/tree/Sixth-Community-Days)
 - Deployment 1: https://ichub1-ichub-frontend.txcd.arena2036.app/
-- Deployment 2: https://ichub1-ichub-frontend.txcd.arena2036.app/
-- Deployment 3: https://ichub1-ichub-frontend.txcd.arena2036.app/
-- Deployment 4: https://ichub1-ichub-frontend.txcd.arena2036.app/
-- Feedback form: _[URL — coaches]_
+- Deployment 2: https://ichub2-ichub-frontend.txcd.arena2036.app/
+- Deployment 3: https://ichub3-ichub-frontend.txcd.arena2036.app/
+- Deployment 4: https://ichub4-ichub-frontend.txcd.arena2036.app/
+
+
+- Feedback form: https://forms.office.com/e/xt24R7Wi6a
+
+Or scan the QR code above:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/66a8957a-d995-40b4-bdac-70aef64d0b81"
+       alt="Código QR para Industry Core Hub Workshop — Feedback"
+       width="250" />
+</p>
+
+
+
