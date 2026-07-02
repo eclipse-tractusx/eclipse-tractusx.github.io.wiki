@@ -45,8 +45,8 @@ Throughout the guide, each action is marked with the role that performs it:
 
 ## Coaches
 
-- **Carlos Diez Rodriguez** — Dataspace Consultant, LKS Next (Spain) [Backend Lead]
-- **Joseba Alvaro Hernandez** — Dataspace Consultant, LKS Next (Spain) [Frontend Lead]
+- **Carlos Diez Rodriguez** — Dataspace Consultant, LKS Next (Spain)
+- **Joseba Alvaro Hernandez** — Dataspace Consultant, LKS Next (Spain)
 
 If you get stuck at any point, ask a coach.
 
@@ -136,6 +136,8 @@ The PCF use case has two flows:
 
 Reminder: name every part with your ID (for example `001-alice-wheel`).
 
+> **How to do it, step by step.** This checklist tells you *what* to do. The full illustrated, click-by-click walkthrough lives in the Industry Core Hub repository, under [`docs/user`](https://github.com/eclipse-tractusx/industry-core-hub/tree/Sixth-Community-Days/docs/user). Open the **[PCF KIT User Guide](https://github.com/eclipse-tractusx/industry-core-hub/blob/Sixth-Community-Days/docs/user/PCF_KIT_GUIDE.md)** and follow it alongside this checklist.
+
 ### Flow A — SYNC (direct sharing on a catalog part)
 
 #### ![Provider](https://img.shields.io/badge/PROVIDER-1d4ed8?style=flat-square) Create, register and share the part
@@ -205,6 +207,8 @@ You will run four provisioning scenarios. Each combines:
 - How the provider delivers the certificate: **AVAILABLE** (consumer must pull/download the data) versus **PUSH** (provider sends the data directly).
 - Who starts the exchange: **RESPONDING** (provider responds to a consumer request) versus **SENDING** (provider sends proactively, with no request).
 
+> **How to do it, step by step.** This checklist tells you *what* to do. The full illustrated, click-by-click walkthrough lives in the Industry Core Hub repository, under [`docs/user`](https://github.com/eclipse-tractusx/industry-core-hub/tree/Sixth-Community-Days/docs/user). Open the **[CCM KIT User Guide](https://github.com/eclipse-tractusx/industry-core-hub/blob/Sixth-Community-Days/docs/user/CCM_KIT_GUIDE.md)** and follow it alongside this checklist.
+
 For each scenario, create the certificate with your ID as the name and the suffix indicated:
 
 | Scenario | Certificate name | Delivery | Trigger |
@@ -264,8 +268,9 @@ To create a certificate: **Certificate Management** (`/certificates`) → **Uplo
 <a id="links"></a>
 
 ## Links
+- [PCF KIT User Guide — full step-by-step tutorial](https://github.com/eclipse-tractusx/industry-core-hub/blob/Sixth-Community-Days/docs/user/PCF_KIT_GUIDE.md)
+- [CCM KIT User Guide — full step-by-step tutorial](https://github.com/eclipse-tractusx/industry-core-hub/blob/Sixth-Community-Days/docs/user/CCM_KIT_GUIDE.md)
 
-- [Industry Core Hub repository (Sixth-Community-Days branch)](https://github.com/eclipse-tractusx/industry-core-hub/tree/Sixth-Community-Days)
 - Deployment 1: https://ichub1-ichub-frontend.txcd.arena2036.app/
 - Deployment 2: https://ichub2-ichub-frontend.txcd.arena2036.app/
 - Deployment 3: https://ichub3-ichub-frontend.txcd.arena2036.app/
