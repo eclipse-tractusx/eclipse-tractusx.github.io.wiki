@@ -3,6 +3,7 @@
 - [Kick-Off](Kick-Off-Joint-Talk-ARENA2036-Catena-X-IDSA)
 - [Keynote](Keynote-AI-in-Data-Spaces)
 - [M-X-Panel](M-X-Panel)
+- [Tech Talk](Tech-Talk)
 - Business Perspective
   - [Dataspace Standards, what’s new on EDWG, ISO/IEC and CEN/CENELEC](Dataspace-Standards-what-new-on-EDWG-ISO-IEC-and-CEN-CENELEC)
   - [ESAUTO-X: The access point to Catena-X for the Spanish Automotive Industry](ESAUTO-X-The-access-point-to-Catena-X-for-the-Spanish-Automotive-Industry)
